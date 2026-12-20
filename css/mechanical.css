@@ -1,0 +1,98 @@
+/* Wharton Creative · mechanical.css
+   The 3D viewer frame and the notes that sit beside each model. */
+
+.model { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: clamp(20px, 3vw, 40px); align-items: start; }
+.model--wide { grid-template-columns: minmax(0, 1.62fr) minmax(0, 1fr); }
+@media (max-width: 980px) { .model, .model--wide { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- viewer ---------- */
+
+.viewer { border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--bg-chrome); }
+.viewer__stage {
+  position: relative; aspect-ratio: 16 / 10; overflow: hidden;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.028) 1px, transparent 1px) 0 0 / 100% 40px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.028) 1px, transparent 1px) 0 0 / 40px 100%,
+    radial-gradient(120% 90% at 50% 38%, #2a2f35 0%, #1c1f22 55%, #151718 100%);
+}
+.viewer__canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; outline-offset: -3px; }
+.viewer__canvas:active { cursor: grabbing; }
+.viewer__poster { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: opacity 0.45s; }
+.viewer.is-live .viewer__poster { opacity: 0; pointer-events: none; }
+.viewer.no-gl .viewer__canvas, .viewer.no-gl .viewer__zoom, .viewer.no-gl .viewer__hint, .viewer.no-gl .viewer__bar { display: none; }
+
+.viewer__zoom { position: absolute; right: 10px; top: 10px; display: grid; gap: 4px; }
+.viewer__zoom button {
+  width: 30px; height: 30px; display: grid; place-items: center;
+  font: 500 1rem/1 var(--font-mono); color: var(--fg);
+  background: rgba(31, 31, 31, 0.86); border: 1px solid var(--line-strong); border-radius: 5px;
+}
+.viewer__zoom button:hover { background: var(--bg-hover); color: var(--fg-strong); }
+.viewer__hint { position: absolute; left: 12px; bottom: 9px; font: 400 0.68rem/1.2 var(--font-mono); color: var(--fg-mute); pointer-events: none; }
+.viewer__tag {
+  position: absolute; left: 0; top: 0; z-index: 2; pointer-events: none; white-space: nowrap;
+  padding: 4px 9px; font: 500 0.72rem/1.2 var(--font-mono); color: #ffffff;
+  background: rgba(4, 57, 94, 0.94); border: 1px solid var(--blue); border-radius: 4px;
+  transform: translate(-50%, calc(-100% - 12px));
+}
+
+.viewer__bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; padding: 8px 10px; border-top: 1px solid var(--line); min-height: 48px; }
+.viewer__meta { margin-left: auto; font: 400 0.7rem/1.2 var(--font-mono); color: var(--fg-mute); }
+.viewer__slider { display: flex; align-items: center; gap: 12px; flex: 1 1 240px; font: 400 0.74rem/1.2 var(--font-mono); color: var(--fg-dim); }
+.viewer__slider output { min-width: 3.4em; text-align: right; color: var(--fg-strong); }
+.viewer__check { display: inline-flex; align-items: center; gap: 7px; font: 400 0.74rem/1.2 var(--font-mono); color: var(--fg-dim); cursor: pointer; }
+.viewer__check:hover { color: var(--fg-strong); }
+input[type="checkbox"] { accent-color: var(--blue-deep); width: 15px; height: 15px; margin: 0; cursor: pointer; }
+
+/* ---------- clip: the three changes ---------- */
+
+.changes { display: grid; gap: 8px; margin-bottom: 22px; }
+.change {
+  --c: var(--blue);
+  display: grid; grid-template-columns: 14px minmax(0, 1fr); gap: 4px 12px; width: 100%; text-align: left;
+  padding: 14px 16px 15px; background: var(--bg-raised); border: 1px solid var(--line); border-radius: var(--radius);
+  transition: border-color 0.15s, background-color 0.15s;
+}
+.change:hover { border-color: var(--line-strong); background: #29292b; }
+.change__sw { width: 12px; height: 12px; margin-top: 5px; border-radius: 3px; background: var(--c); grid-row: 1 / span 2; }
+.change__t { font: 650 1rem/1.3 var(--font-display); font-stretch: 104%; color: var(--fg-strong); }
+.change__d { grid-column: 2; font-size: 0.88rem; line-height: 1.5; color: var(--fg); }
+.change[aria-pressed="true"] { border-color: var(--blue); background: var(--blue-wash); }
+
+/* ---------- scanner: part list ---------- */
+
+.parts { display: grid; gap: 2px; counter-reset: part; }
+.part {
+  --c: var(--blue);
+  display: grid; grid-template-columns: 26px 12px minmax(0, 1fr); align-items: baseline; gap: 0 10px; width: 100%; text-align: left;
+  padding: 9px 10px; border-radius: 5px; border: 1px solid transparent;
+  transition: background-color 0.12s, border-color 0.12s;
+}
+.part:hover { background: var(--bg-raised); }
+.part__n { font: 400 0.7rem/1.4 var(--font-mono); color: var(--fg-mute); }
+.part__sw { width: 10px; height: 10px; border-radius: 2px; background: var(--c); align-self: center; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.12); }
+.part__t { font: 600 0.92rem/1.3 var(--font-body); color: var(--fg-strong); }
+.part__d { grid-column: 3; font-size: 0.8rem; line-height: 1.45; color: var(--fg-dim); }
+.part[aria-pressed="true"] { background: var(--blue-wash); border-color: rgba(55, 148, 255, 0.5); }
+.part[aria-pressed="true"] .part__n { color: var(--blue-pale); }
+.scanner-stats { margin-top: clamp(24px, 3vw, 36px); }
+@media (min-width: 981px) {
+  .scanner-stats { grid-template-columns: 1.5fr repeat(4, 1fr); }
+  .model > .viewer { position: sticky; top: calc(var(--chrome-top) + 16px); }
+}
+.scanner-stats + .note { margin-top: 16px; }
+
+/* ---------- frame: where the ties go ---------- */
+
+.ties { display: grid; border-top: 1px solid var(--line); }
+.tie-row { display: grid; grid-template-columns: 16px 12px minmax(0, 1fr) auto; align-items: center; gap: 0 12px; padding: 11px 2px; border-bottom: 1px solid var(--line); cursor: pointer; }
+.tie-row--plain { cursor: default; }
+.tie-row__sw { width: 12px; height: 12px; border-radius: 3px; background: var(--c); }
+.tie-row__t { font: 600 0.95rem/1.3 var(--font-body); color: var(--fg-strong); }
+.tie-row__t small { display: block; font: 400 0.72rem/1.4 var(--font-mono); color: var(--fg-mute); }
+.tie-row b { font: 760 1.3rem/1 var(--font-display); font-stretch: 112%; color: var(--fg-strong); min-width: 2ch; text-align: right; }
+.tie-row input:not(:checked) ~ .tie-row__t, .tie-row input:not(:checked) ~ b { opacity: 0.45; }
+.ties__total { display: flex; align-items: baseline; justify-content: flex-end; gap: 10px; padding: 14px 2px 22px; font: 400 0.76rem/1 var(--font-mono); color: var(--fg-mute); }
+.ties__total output { font: 800 2.3rem/0.9 var(--font-display); font-stretch: 118%; color: var(--green); }
+
+.card__chips { margin-top: 14px; }

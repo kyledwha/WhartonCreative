@@ -1,0 +1,147 @@
+/* Wharton Creative · prototypes.css
+   Three interactive concept illustrations (wrist phone, printed capacitor, gear generator)
+   and the earlier inventions. */
+
+.proto-note { margin-top: 24px; max-width: 72ch; }
+
+/* ---------- shared figure frame ---------- */
+
+.proto { align-items: start; }
+.proto__fig { display: flex; flex-direction: column; min-width: 0; }
+.proto__stage {
+  position: relative;
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.026) 1px, transparent 1px) 0 0 / 100% 26px,
+    linear-gradient(90deg, rgba(255, 255, 255, 0.026) 1px, transparent 1px) 0 0 / 26px 100%,
+    radial-gradient(120% 100% at 50% 40%, #272b30 0%, #1c1e21 60%, #17181a 100%);
+}
+.proto__svg { display: block; width: 100%; height: auto; }
+.proto__svg text { font: 400 11px/1 var(--font-mono); fill: var(--fg-dim); }
+
+.proto__legend {
+  display: flex; flex-wrap: wrap; gap: 6px 20px; margin: 0; padding: 2px 14px 12px; list-style: none;
+  font: 400 0.7rem/1.3 var(--font-mono); color: var(--fg-dim);
+}
+.proto__legend li { display: inline-flex; align-items: center; gap: 8px; }
+.lg { flex: none; display: inline-block; width: 12px; height: 9px; border-radius: 1px; }
+.lg--s { background: #40444a; }
+.lg--c { background: var(--green); }
+.lg--d { background: #2c6cb0; }
+.lg--screen { width: 18px; height: 3px; border-radius: 2px; background: var(--green); }
+.lg--joint { width: 1px; height: 12px; margin-inline: 5px; background: rgba(156, 220, 254, 0.7); }
+
+.proto__controls { display: flex; align-items: center; gap: 10px 16px; padding: 9px 12px 9px 14px; border-top: 1px solid var(--line); }
+.proto__controls--wrap { flex-wrap: wrap; justify-content: space-between; }
+.proto__ctl { flex: 1 1 auto; display: flex; align-items: center; gap: 10px; min-width: 0; font: 400 0.72rem/1.2 var(--font-mono); color: var(--fg-mute); white-space: nowrap; }
+.proto__ctl .range { flex: 1 1 auto; min-width: 56px; }
+.proto__controls .btn { flex: none; }
+
+.proto__notes { display: grid; gap: 20px; align-content: start; min-width: 0; }
+.proto__notes > .h3 { margin-bottom: -8px; }
+.proto__why {
+  max-width: 54ch; padding: 2px 0 2px 16px; border-left: 2px solid var(--green);
+  font-size: 1.04rem; line-height: 1.5; color: var(--fg-strong); text-wrap: pretty;
+}
+
+/* ---------- 01 · wrist phone ---------- */
+
+.wr-wrist ellipse { fill: #2a2e32; stroke: #5d636b; stroke-width: 1.2; stroke-dasharray: 4 4; }
+.wr-wrist text { text-anchor: middle; fill: var(--fg); }
+.wr-body { fill: #0e1012; stroke: var(--blue-soft); stroke-width: 1.4; stroke-linejoin: round; }
+.wr-seg { fill: none; stroke: rgba(156, 220, 254, 0.42); stroke-width: 1; }
+.wr-screen { fill: none; stroke: var(--green); stroke-width: 2.6; stroke-linecap: round; }
+.wr-dim path { fill: none; stroke: var(--fg-mute); stroke-width: 1; }
+.wr-dim text { text-anchor: middle; }
+
+/* ---------- 02 · printed capacitor ---------- */
+
+.pr-bed { fill: none; stroke: var(--fg-mute); stroke-width: 2; stroke-linecap: round; }
+[data-printer-layers] rect { stroke: #17181a; stroke-width: 0.7; }
+.pr-s { fill: #40444a; }
+.pr-c { fill: var(--green); }
+.pr-d { fill: #2c6cb0; }
+.pr-label { text-anchor: middle; fill: var(--fg-dim); }
+.pr-head path { fill: #2d2d30; stroke: var(--fg-dim); stroke-width: 1.2; stroke-linejoin: round; }
+.pr-head .pr-head__tip { fill: var(--fg-mute); stroke: none; }
+.pr-head[data-mat="c"] .pr-head__tip { fill: var(--green); }
+.pr-head[data-mat="d"] .pr-head__tip { fill: var(--blue); }
+
+.capcalc { container-type: inline-size; }
+.capcalc .pane__body { display: grid; gap: 10px; }
+.capcalc__row {
+  display: grid; grid-template-columns: 8.4em minmax(0, 1fr) 6.8em; align-items: center; gap: 4px 12px;
+  font: 400 0.76rem/1.3 var(--font-mono); color: var(--fg-dim);
+}
+.capcalc__row output { text-align: right; color: var(--fg-strong); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.capcalc__row .seg { justify-self: start; }
+.capcalc__out {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 20px;
+  margin-top: 6px; padding-top: 16px; border-top: 1px solid var(--line);
+}
+.capcalc__c { font: 760 clamp(1.8rem, 3.4vw, 2.5rem)/1 var(--font-display); font-stretch: 112%; color: var(--green); font-variant-numeric: tabular-nums; }
+.capcalc__f { font: 400 0.8rem/1.4 var(--font-mono); color: var(--fg-dim); white-space: nowrap; }
+.capcalc__f sub { font-size: 0.72em; }
+@container (max-width: 440px) {
+  .capcalc__row { grid-template-columns: minmax(0, 1fr) auto; }
+  .capcalc__row > :nth-child(2) { grid-column: 1 / -1; grid-row: 2; }
+  .capcalc__row > output { grid-column: 2; grid-row: 1; }
+}
+
+/* ---------- 03 · gear generator ---------- */
+
+.gen__svg { -webkit-user-select: none; user-select: none; }
+.gn-case { fill: #1a1b1d; stroke: var(--line-strong); stroke-width: 1.5; }
+.gn-cam rect { fill: #131415; stroke: var(--line-strong); stroke-width: 1.2; }
+.gn-cam circle { fill: #0b0c0d; stroke: #3a3d42; stroke-width: 1.2; }
+
+.gn-gear { --g-fill: #1b4a7c; --g-line: #6cb6ff; }
+.gn-gear--p2 { --g-fill: #16574c; --g-line: #4ec9b0; }
+.gn-gear--p3 { --g-fill: #2b3a4b; --g-line: #8aa4bf; }
+.gn-gear use { fill: var(--g-fill); stroke: var(--g-line); stroke-width: 0.9; stroke-linejoin: round; }
+.gn-blur { fill: var(--g-fill); stroke: var(--g-line); stroke-width: 1; stroke-dasharray: 1.5 4; opacity: 0; }
+.gn-gear--wheel { cursor: grab; touch-action: none; }
+.gen__svg.is-dragging, .gen__svg.is-dragging .gn-gear--wheel { cursor: grabbing; }
+.gn-grip { fill: #0c2440; stroke: var(--blue-pale); stroke-width: 1.3; }
+.gn-gen { fill: #101112; stroke: var(--green); stroke-width: 1.2; stroke-dasharray: 3 3; }
+.proto__svg text.gn-label { text-anchor: middle; fill: var(--fg-mute); }
+.gn-hint { pointer-events: none; transition: opacity 0.4s; }
+.gn-hint path { fill: none; stroke: var(--fg-dim); stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+.gn-hint text { text-anchor: middle; }
+
+.gen__readout { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin: 0; background: var(--line); border-top: 1px solid var(--line); }
+.gen__readout > div { background: var(--bg-raised); padding: 10px 14px 11px; min-width: 0; }
+.gen__readout dt { font: 400 0.68rem/1.3 var(--font-mono); color: var(--fg-mute); }
+.gen__readout dd { margin: 5px 0 0; font: 600 1.08rem/1.1 var(--font-mono); color: var(--fg-strong); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.gen__readout > div:nth-child(2) dd { color: var(--blue-pale); }
+.gen__readout > div:nth-child(3) dd { color: var(--green); }
+.gen__meter { display: flex; align-items: center; gap: 12px; padding: 10px 14px 12px; border-top: 1px solid var(--line); font: 400 0.68rem/1 var(--font-mono); color: var(--fg-mute); }
+.gen__meter i { flex: 1 1 auto; height: 6px; border-radius: 3px; background: linear-gradient(to right, var(--green) var(--v, 0%), var(--line-strong) var(--v, 0%)); }
+
+/* ---------- 04 · earlier inventions ---------- */
+
+.invention { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.invention > .h3 + p { margin-top: 0; }
+
+.proto-cta {
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  margin-top: clamp(28px, 4vw, 48px); padding: clamp(20px, 3vw, 30px) clamp(20px, 3vw, 36px);
+  border: 1px solid var(--line-strong); border-radius: var(--radius);
+  background: linear-gradient(100deg, var(--blue-wash), var(--green-wash));
+  color: var(--fg-strong); text-decoration: none; transition: border-color 0.15s;
+}
+.proto-cta:hover { border-color: var(--blue); text-decoration: none; }
+.proto-cta small { display: block; font: italic 400 0.78rem/1.4 var(--font-mono); color: var(--green-comment); margin-bottom: 6px; }
+.proto-cta strong { font: 760 clamp(1.3rem, 2.6vw, 1.9rem)/1.1 var(--font-display); font-stretch: 112%; }
+.proto-cta .ico { flex: none; width: 30px; height: 30px; color: var(--green); transition: transform 0.25s var(--ease); }
+.proto-cta:hover .ico { transform: translateX(6px); }
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 600px) {
+  .proto__svg text { font-size: 15px; }
+  .gen__readout dd { font-size: 0.92rem; }
+  .gen__readout > div { padding-inline: 10px; }
+}
+@media (max-width: 380px) {
+  .proto__ctl { gap: 7px; }
+}

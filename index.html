@@ -1,0 +1,1798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kyle Wharton · Engineering portfolio</title>
+<meta name="claude:search" content="Portfolio site for Kyle Wharton of Wharton Creative, an engineering consultant in Grand Junction, Colorado. The landing page is a résumé torn into scraps, and four more tabs cover electrical, software, mechanical and prototype work with a schematic sheet viewer, a working demo of a docked desktop app, 3D model viewers and interactive concept drawings. It looks like a dark code editor in the style of VS Code, with blue and green highlights, a tab strip and a command palette. Also a personal website, an online CV or an engineering showcase.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Kyle Wharton is an engineering consultant in Grand Junction, Colorado working across electrical, software and mechanical engineering: machine schematics, desktop tools, 3D printed parts and prototypes.">
+<meta name="author" content="Kyle Wharton">
+<meta name="theme-color" content="#181818">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Kyle Wharton · Engineering portfolio">
+<meta property="og:description" content="Electrical, software and mechanical engineering, plus a shelf of prototypes. Wharton Creative, Grand Junction, Colorado.">
+<meta property="og:url" content="https://whartoncreative.com/">
+<meta property="og:image" content="https://whartoncreative.com/assets/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kyle Wharton, engineering consultant and software and systems engineer, shown in a code editor style layout.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://whartoncreative.com/">
+<link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Kyle Wharton","jobTitle":"Engineering Consultant","url":"https://whartoncreative.com/","address":{"@type":"PostalAddress","addressLocality":"Grand Junction","addressRegion":"CO","addressCountry":"US"},"knowsAbout":["Electrical engineering","Software engineering","Mechanical engineering","Industrial automation","AutoCAD Electrical","C#","Python"]}</script>
+<link rel="preload" href="assets/fonts/archivo-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/jetbrains-mono-var.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/shell.css">
+<link rel="stylesheet" href="css/tear.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/electrical.css">
+<link rel="stylesheet" href="css/software.css">
+<link rel="stylesheet" href="css/mechanical.css">
+<link rel="stylesheet" href="css/prototypes.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="i-files" viewBox="0 0 24 24"><path d="M9 3h7l4 4v10H9z"/><path d="M16 3v4h4"/><path d="M5 8v13h10"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2 5 14h6l-1 8 9-12h-6z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m8 7-5 5 5 5"/><path d="m16 7 5 5-5 5"/><path d="m14 4-4 16"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><path d="M12 8.6a3.4 3.4 0 1 0 0 6.8 3.4 3.4 0 0 0 0-6.8z"/><path d="M10.3 2.5h3.4l.5 2.6 1.8.8 2.2-1.5 2.4 2.4-1.5 2.2.8 1.8 2.6.5v3.4l-2.6.5-.8 1.8 1.5 2.2-2.4 2.4-2.2-1.5-1.8.8-.5 2.6h-3.4l-.5-2.6-1.8-.8-2.2 1.5-2.4-2.4 1.5-2.2-.8-1.8-2.6-.5v-3.4l2.6-.5.8-1.8-1.5-2.2 2.4-2.4 2.2 1.5 1.8-.8z"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6"/><path d="M10 3v6l-5.2 9a2 2 0 0 0 1.7 3h11a2 2 0 0 0 1.7-3L14 9V3"/><path d="M7.5 15h9"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><path d="M4 11a7 7 0 1 0 14 0 7 7 0 0 0-14 0z"/><path d="m16 16 4.5 4.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M3 6h18v12H3z"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11z"/><path d="M12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><path d="M8 8h12v12H8z"/><path d="M4 16V4h12"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12"/><path d="M18 6 6 18"/></symbol>
+    <symbol id="i-chev-r" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-chev-l" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-chev-d" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow-r" viewBox="0 0 24 24"><path d="M4 12h16"/><path d="m14 6 6 6-6 6"/></symbol>
+    <symbol id="i-arrow-d" viewBox="0 0 24 24"><path d="M12 4v16"/><path d="m6 14 6 6 6-6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M4 9V4h5"/><path d="M20 9V4h-5"/><path d="M4 15v5h5"/><path d="M20 15v5h-5"/></symbol>
+    <symbol id="i-branch" viewBox="0 0 24 24"><path d="M7 4v10"/><path d="M7 14a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/><path d="M17 5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/><path d="M17 10c0 4.5-10 2-10 6"/></symbol>
+    <symbol id="i-outline" viewBox="0 0 24 24"><path d="M4 5h16v14H4z"/><path d="M14 5v14"/><path d="M16.5 9h1.5"/><path d="M16.5 12h1.5"/></symbol>
+    <symbol id="i-symbol" viewBox="0 0 24 24"><path d="M5 5h14v14H5z"/><path d="M9 9h6"/><path d="M9 13h4"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7z"/><path d="m3 7 9 5 9-5"/><path d="M12 12v10"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14"/><path d="M16 5v14"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M20 12a8 8 0 1 1-2.6-5.9"/><path d="M20 4v5h-5"/></symbol>
+    <symbol id="i-rip" viewBox="0 0 24 24"><path d="M5 3h14v6l-2.5 1.5L14 9l-2.5 1.5L9 9l-2.5 1.5L5 9z"/><path d="M5 21h14v-6l-2.5 1.5L14 15l-2.5 1.5L9 15l-2.5 1.5L5 15z"/></symbol>
+    <symbol id="i-sheet" viewBox="0 0 24 24"><path d="M3 5h18v14H3z"/><path d="M14 15h7"/><path d="M14 15v4"/><path d="M6 9h4v3H6z"/><path d="M10 10.5h4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M12 11v6"/><path d="M12 7.5v.01"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M2 12h3l2-7 3 14 3-10 2 5 2-2h5"/></symbol>
+    <symbol id="i-chip" viewBox="0 0 24 24"><path d="M7 7h10v10H7z"/><path d="M10 3v4"/><path d="M14 3v4"/><path d="M10 17v4"/><path d="M14 17v4"/><path d="M3 10h4"/><path d="M3 14h4"/><path d="M17 10h4"/><path d="M17 14h4"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><path d="M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6z"/></symbol>
+    <symbol id="i-home3d" viewBox="0 0 24 24"><path d="m3 11 9-7 9 7"/><path d="M5 10v10h14V10"/></symbol>
+    <symbol id="i-ruler" viewBox="0 0 24 24"><path d="m3 17 14-14 4 4L7 21z"/><path d="m7 13 2 2"/><path d="m10 10 2 2"/><path d="m13 7 2 2"/></symbol>
+    <path id="gear-40" fill-rule="evenodd" d="M75.32 -3.43 L83.78 -1.71 L83.78 1.71 L75.32 3.43 L74.93 8.39 L83.02 11.42 L82.48 14.80 L73.86 15.17 L72.70 20.01 L80.21 24.26 L79.15 27.52 L70.57 26.54 L68.67 31.14 L75.43 36.51 L73.87 39.56 L65.55 37.25 L62.95 41.50 L68.79 47.86 L66.78 50.63 L58.92 47.05 L55.69 50.83 L60.45 58.03 L58.03 60.45 L50.83 55.69 L47.05 58.92 L50.63 66.78 L47.86 68.79 L41.50 62.95 L37.25 65.55 L39.56 73.87 L36.51 75.43 L31.14 68.67 L26.54 70.57 L27.52 79.15 L24.26 80.21 L20.01 72.70 L15.17 73.86 L14.80 82.48 L11.42 83.02 L8.39 74.93 L3.43 75.32 L1.71 83.78 L-1.71 83.78 L-3.43 75.32 L-8.39 74.93 L-11.42 83.02 L-14.80 82.48 L-15.17 73.86 L-20.01 72.70 L-24.26 80.21 L-27.52 79.15 L-26.54 70.57 L-31.14 68.67 L-36.51 75.43 L-39.56 73.87 L-37.25 65.55 L-41.50 62.95 L-47.86 68.79 L-50.63 66.78 L-47.05 58.92 L-50.83 55.69 L-58.03 60.45 L-60.45 58.03 L-55.69 50.83 L-58.92 47.05 L-66.78 50.63 L-68.79 47.86 L-62.95 41.50 L-65.55 37.25 L-73.87 39.56 L-75.43 36.51 L-68.67 31.14 L-70.57 26.54 L-79.15 27.52 L-80.21 24.26 L-72.70 20.01 L-73.86 15.17 L-82.48 14.80 L-83.02 11.42 L-74.93 8.39 L-75.32 3.43 L-83.78 1.71 L-83.78 -1.71 L-75.32 -3.43 L-74.93 -8.39 L-83.02 -11.42 L-82.48 -14.80 L-73.86 -15.17 L-72.70 -20.01 L-80.21 -24.26 L-79.15 -27.52 L-70.57 -26.54 L-68.67 -31.14 L-75.43 -36.51 L-73.87 -39.56 L-65.55 -37.25 L-62.95 -41.50 L-68.79 -47.86 L-66.78 -50.63 L-58.92 -47.05 L-55.69 -50.83 L-60.45 -58.03 L-58.03 -60.45 L-50.83 -55.69 L-47.05 -58.92 L-50.63 -66.78 L-47.86 -68.79 L-41.50 -62.95 L-37.25 -65.55 L-39.56 -73.87 L-36.51 -75.43 L-31.14 -68.67 L-26.54 -70.57 L-27.52 -79.15 L-24.26 -80.21 L-20.01 -72.70 L-15.17 -73.86 L-14.80 -82.48 L-11.42 -83.02 L-8.39 -74.93 L-3.43 -75.32 L-1.71 -83.78 L1.71 -83.78 L3.43 -75.32 L8.39 -74.93 L11.42 -83.02 L14.80 -82.48 L15.17 -73.86 L20.01 -72.70 L24.26 -80.21 L27.52 -79.15 L26.54 -70.57 L31.14 -68.67 L36.51 -75.43 L39.56 -73.87 L37.25 -65.55 L41.50 -62.95 L47.86 -68.79 L50.63 -66.78 L47.05 -58.92 L50.83 -55.69 L58.03 -60.45 L60.45 -58.03 L55.69 -50.83 L58.92 -47.05 L66.78 -50.63 L68.79 -47.86 L62.95 -41.50 L65.55 -37.25 L73.87 -39.56 L75.43 -36.51 L68.67 -31.14 L70.57 -26.54 L79.15 -27.52 L80.21 -24.26 L72.70 -20.01 L73.86 -15.17 L82.48 -14.80 L83.02 -11.42 L74.93 -8.39 Z M25.60 0 A25.60 25.60 0 1 0 -25.60 0 A25.60 25.60 0 1 0 25.60 0 Z M57.18 25.25 A13.45 13.45 0 1 0 30.29 25.25 A13.45 13.45 0 1 0 57.18 25.25 Z M13.45 50.50 A13.45 13.45 0 1 0 -13.45 50.50 A13.45 13.45 0 1 0 13.45 50.50 Z M-30.29 25.25 A13.45 13.45 0 1 0 -57.18 25.25 A13.45 13.45 0 1 0 -30.29 25.25 Z M-30.29 -25.25 A13.45 13.45 0 1 0 -57.18 -25.25 A13.45 13.45 0 1 0 -30.29 -25.25 Z M13.45 -50.50 A13.45 13.45 0 1 0 -13.45 -50.50 A13.45 13.45 0 1 0 13.45 -50.50 Z M57.18 -25.25 A13.45 13.45 0 1 0 30.29 -25.25 A13.45 13.45 0 1 0 57.18 -25.25 Z"/>
+    <path id="gear-24" fill-rule="evenodd" d="M43.27 -3.29 L51.77 -1.76 L51.77 1.76 L43.27 3.29 L42.65 8.02 L50.46 11.70 L49.55 15.10 L40.95 14.38 L39.12 18.79 L45.72 24.36 L43.95 27.41 L35.83 24.49 L32.93 28.27 L37.85 35.36 L35.36 37.85 L28.27 32.93 L24.49 35.83 L27.41 43.95 L24.36 45.72 L18.79 39.12 L14.38 40.95 L15.10 49.55 L11.70 50.46 L8.02 42.65 L3.29 43.27 L1.76 51.77 L-1.76 51.77 L-3.29 43.27 L-8.02 42.65 L-11.70 50.46 L-15.10 49.55 L-14.38 40.95 L-18.79 39.12 L-24.36 45.72 L-27.41 43.95 L-24.49 35.83 L-28.27 32.93 L-35.36 37.85 L-37.85 35.36 L-32.93 28.27 L-35.83 24.49 L-43.95 27.41 L-45.72 24.36 L-39.12 18.79 L-40.95 14.38 L-49.55 15.10 L-50.46 11.70 L-42.65 8.02 L-43.27 3.29 L-51.77 1.76 L-51.77 -1.76 L-43.27 -3.29 L-42.65 -8.02 L-50.46 -11.70 L-49.55 -15.10 L-40.95 -14.38 L-39.12 -18.79 L-45.72 -24.36 L-43.95 -27.41 L-35.83 -24.49 L-32.93 -28.27 L-37.85 -35.36 L-35.36 -37.85 L-28.27 -32.93 L-24.49 -35.83 L-27.41 -43.95 L-24.36 -45.72 L-18.79 -39.12 L-14.38 -40.95 L-15.10 -49.55 L-11.70 -50.46 L-8.02 -42.65 L-3.29 -43.27 L-1.76 -51.77 L1.76 -51.77 L3.29 -43.27 L8.02 -42.65 L11.70 -50.46 L15.10 -49.55 L14.38 -40.95 L18.79 -39.12 L24.36 -45.72 L27.41 -43.95 L24.49 -35.83 L28.27 -32.93 L35.36 -37.85 L37.85 -35.36 L32.93 -28.27 L35.83 -24.49 L43.95 -27.41 L45.72 -24.36 L39.12 -18.79 L40.95 -14.38 L49.55 -15.10 L50.46 -11.70 L42.65 -8.02 Z M15.36 0 A15.36 15.36 0 1 0 -15.36 0 A15.36 15.36 0 1 0 15.36 0 Z M31.34 17.27 A7.57 7.57 0 1 0 16.20 17.27 A7.57 7.57 0 1 0 31.34 17.27 Z M-1.51 27.94 A7.57 7.57 0 1 0 -16.65 27.94 A7.57 7.57 0 1 0 -1.51 27.94 Z M-21.81 0.00 A7.57 7.57 0 1 0 -36.95 0.00 A7.57 7.57 0 1 0 -21.81 0.00 Z M-1.51 -27.94 A7.57 7.57 0 1 0 -16.65 -27.94 A7.57 7.57 0 1 0 -1.51 -27.94 Z M31.34 -17.27 A7.57 7.57 0 1 0 16.20 -17.27 A7.57 7.57 0 1 0 31.34 -17.27 Z"/>
+    <path id="gear-16" fill-rule="evenodd" d="M27.22 -3.11 L35.75 -1.83 L35.75 1.83 L27.22 3.11 L26.34 7.54 L33.73 11.99 L32.33 15.37 L23.96 13.29 L21.45 17.05 L26.57 23.99 L23.99 26.57 L17.05 21.45 L13.29 23.96 L15.37 32.33 L11.99 33.73 L7.54 26.34 L3.11 27.22 L1.83 35.75 L-1.83 35.75 L-3.11 27.22 L-7.54 26.34 L-11.99 33.73 L-15.37 32.33 L-13.29 23.96 L-17.05 21.45 L-23.99 26.57 L-26.57 23.99 L-21.45 17.05 L-23.96 13.29 L-32.33 15.37 L-33.73 11.99 L-26.34 7.54 L-27.22 3.11 L-35.75 1.83 L-35.75 -1.83 L-27.22 -3.11 L-26.34 -7.54 L-33.73 -11.99 L-32.33 -15.37 L-23.96 -13.29 L-21.45 -17.05 L-26.57 -23.99 L-23.99 -26.57 L-17.05 -21.45 L-13.29 -23.96 L-15.37 -32.33 L-11.99 -33.73 L-7.54 -26.34 L-3.11 -27.22 L-1.83 -35.75 L1.83 -35.75 L3.11 -27.22 L7.54 -26.34 L11.99 -33.73 L15.37 -32.33 L13.29 -23.96 L17.05 -21.45 L23.99 -26.57 L26.57 -23.99 L21.45 -17.05 L23.96 -13.29 L32.33 -15.37 L33.73 -11.99 L26.34 -7.54 Z M10.24 0 A10.24 10.24 0 1 0 -10.24 0 A10.24 10.24 0 1 0 10.24 0 Z M17.94 13.31 A4.63 4.63 0 1 0 8.67 13.31 A4.63 4.63 0 1 0 17.94 13.31 Z M-8.67 13.31 A4.63 4.63 0 1 0 -17.94 13.31 A4.63 4.63 0 1 0 -8.67 13.31 Z M-8.67 -13.31 A4.63 4.63 0 1 0 -17.94 -13.31 A4.63 4.63 0 1 0 -8.67 -13.31 Z M17.94 -13.31 A4.63 4.63 0 1 0 8.67 -13.31 A4.63 4.63 0 1 0 17.94 -13.31 Z"/>
+    <path id="gear-12" fill-rule="evenodd" d="M19.18 -2.93 L27.74 -1.89 L27.74 1.89 L19.18 2.93 L18.07 7.05 L24.97 12.23 L23.07 15.51 L15.14 12.13 L12.13 15.14 L15.51 23.07 L12.23 24.97 L7.05 18.07 L2.93 19.18 L1.89 27.74 L-1.89 27.74 L-2.93 19.18 L-7.05 18.07 L-12.23 24.97 L-15.51 23.07 L-12.13 15.14 L-15.14 12.13 L-23.07 15.51 L-24.97 12.23 L-18.07 7.05 L-19.18 2.93 L-27.74 1.89 L-27.74 -1.89 L-19.18 -2.93 L-18.07 -7.05 L-24.97 -12.23 L-23.07 -15.51 L-15.14 -12.13 L-12.13 -15.14 L-15.51 -23.07 L-12.23 -24.97 L-7.05 -18.07 L-2.93 -19.18 L-1.89 -27.74 L1.89 -27.74 L2.93 -19.18 L7.05 -18.07 L12.23 -24.97 L15.51 -23.07 L12.13 -15.14 L15.14 -12.13 L23.07 -15.51 L24.97 -12.23 L18.07 -7.05 Z M7.68 0 A7.68 7.68 0 1 0 -7.68 0 A7.68 7.68 0 1 0 7.68 0 Z"/>
+    <path id="gear-8" fill-rule="evenodd" d="M11.11 -2.57 L19.70 -2.02 L19.70 2.02 L11.11 2.57 L9.67 6.03 L15.35 12.50 L12.50 15.35 L6.03 9.67 L2.57 11.11 L2.02 19.70 L-2.02 19.70 L-2.57 11.11 L-6.03 9.67 L-12.50 15.35 L-15.35 12.50 L-9.67 6.03 L-11.11 2.57 L-19.70 2.02 L-19.70 -2.02 L-11.11 -2.57 L-9.67 -6.03 L-15.35 -12.50 L-12.50 -15.35 L-6.03 -9.67 L-2.57 -11.11 L-2.02 -19.70 L2.02 -19.70 L2.57 -11.11 L6.03 -9.67 L12.50 -15.35 L15.35 -12.50 L9.67 -6.03 Z M5.12 0 A5.12 5.12 0 1 0 -5.12 0 A5.12 5.12 0 1 0 5.12 0 Z"/>
+    <symbol id="i-award" viewBox="0 0 24 24"><path d="M12 3a6 6 0 1 0 0 12 6 6 0 0 0 0-12z"/><path d="m8.5 14-1.5 7 5-3 5 3-1.5-7"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#content">Skip to content</a>
+
+<header class="titlebar">
+  <a class="brand" href="#home" aria-label="Wharton Creative, home">
+    <span class="brand__mark">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M4 9l4 14L12.5 12.5l3.5 10.5 3.5-10.5" fill="none" stroke="#3794ff" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 12a6.4 6.4 0 1 0 0 8" fill="none" stroke="#4ec9b0" stroke-width="2.7" stroke-linecap="round"/></svg>
+    </span>
+    <span class="brand__name">Wharton Creative</span>
+  </a>
+  <button class="cmd" type="button" data-action="palette" aria-haspopup="dialog" aria-label="Search the site and run commands">
+    <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+    <span class="cmd__label">Search Kyle's work</span>
+    <kbd data-kbd-mod>Ctrl K</kbd>
+  </button>
+  <div class="titlebar__actions">
+    <button class="tb-btn tb-btn--icon tb-btn--outline" type="button" data-action="toggle-outline" aria-pressed="true" aria-label="Toggle outline panel" title="Toggle outline panel">
+      <svg class="ico" aria-hidden="true"><use href="#i-outline"/></svg>
+    </button>
+    <a class="tb-btn" href="#home-contact">
+      <svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>
+      <span>Contact</span>
+    </a>
+  </div>
+</header>
+
+<nav class="rail" aria-label="Sections">
+  <ul>
+    <li><a href="#home" data-nav="home" data-tip="Résumé" aria-label="Résumé"><svg class="ico" aria-hidden="true"><use href="#i-files"/></svg></a></li>
+    <li><a href="#electrical" data-nav="electrical" data-tip="Electrical Engineering" aria-label="Electrical Engineering"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg></a></li>
+    <li><a href="#software" data-nav="software" data-tip="Software Engineering" aria-label="Software Engineering"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg></a></li>
+    <li><a href="#mechanical" data-nav="mechanical" data-tip="Mechanical Engineering" aria-label="Mechanical Engineering"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg></a></li>
+    <li><a href="#prototypes" data-nav="prototypes" data-tip="Prototypes" aria-label="Prototypes"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg></a></li>
+  </ul>
+  <ul>
+    <li><button type="button" data-action="palette" data-tip="Search (Ctrl K)" aria-label="Search"><svg class="ico" aria-hidden="true"><use href="#i-search"/></svg></button></li>
+    <li><a href="#home-contact" data-tip="Contact" aria-label="Contact"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+  </ul>
+</nav>
+
+<div class="workbench">
+  <div class="tabstrip" role="tablist" aria-label="Portfolio tabs">
+    <a class="tab tab--blue" role="tab" href="#home" id="tab-home" data-nav="home" aria-controls="home" aria-selected="true"><svg class="ico" aria-hidden="true"><use href="#i-files"/></svg><span>resume<span class="ext">.md</span></span></a>
+    <a class="tab tab--green" role="tab" href="#electrical" id="tab-electrical" data-nav="electrical" aria-controls="electrical" aria-selected="false" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg><span>electrical<span class="ext">.sch</span></span></a>
+    <a class="tab tab--blue" role="tab" href="#software" id="tab-software" data-nav="software" aria-controls="software" aria-selected="false" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><span>software<span class="ext">.cs</span></span></a>
+    <a class="tab tab--green" role="tab" href="#mechanical" id="tab-mechanical" data-nav="mechanical" aria-controls="mechanical" aria-selected="false" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg><span>mechanical<span class="ext">.step</span></span></a>
+    <a class="tab tab--blue" role="tab" href="#prototypes" id="tab-prototypes" data-nav="prototypes" aria-controls="prototypes" aria-selected="false" tabindex="-1"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg><span>prototypes<span class="ext">.lab</span></span></a>
+  </div>
+
+  <div class="crumbs" aria-label="Breadcrumb">
+    <span class="crumbs__root">wharton-creative</span>
+    <svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg>
+    <span class="crumbs__file" data-crumb-file>resume.md</span>
+    <svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg>
+    <button class="crumbs__sec" type="button" data-action="crumb-menu" aria-haspopup="true" aria-expanded="false" aria-label="Jump to a section on this page">
+      <svg class="ico" aria-hidden="true"><use href="#i-symbol"/></svg>
+      <span data-crumb-sec>Top</span>
+      <svg class="ico ico--chev" aria-hidden="true"><use href="#i-chev-d"/></svg>
+    </button>
+    <div class="crumbs__menu" data-crumb-menu hidden></div>
+  </div>
+
+  <div class="editor" data-editor>
+    <main id="content">
+
+<section class="page is-active" id="home" role="tabpanel" aria-labelledby="tab-home" tabindex="-1">
+
+  <!-- ================= hero: the résumé, ripped apart ================= -->
+  <div class="sec sec--flush home-hero" id="home-resume" data-title="The résumé, ripped apart" data-keys="hero top paper torn">
+    <div class="wrap home-hero__grid">
+
+      <div class="home-hero__intro">
+        <span class="kicker">// resume.md <b>· ripped apart on purpose</b></span>
+        <h1 class="display">Kyle<br>Wharton</h1>
+        <p class="home-hero__role"><span>Engineering consultant</span><span>Software &amp; systems engineer</span></p>
+        <p class="lead">I work on the whole machine: the circuit, the code that runs it and the bracket it bolts to. So I tore my résumé into the pieces that matter. Pick one up, or open a tab.</p>
+        <div class="home-hero__cta">
+          <a class="btn btn--primary" href="#home-work"><span>See the work</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-d"/></svg></a>
+          <button class="btn btn--ghost" type="button" data-resume-toggle aria-pressed="false">
+            <svg class="ico" aria-hidden="true"><use href="#i-rip"/></svg><span data-resume-toggle-label>Tape it back together</span>
+          </button>
+        </div>
+        <dl class="home-hero__facts">
+          <div><dt>base</dt><dd>Grand Junction, Colorado</dd></div>
+          <div><dt>now</dt><dd>Product service engineering at GPD Global</dd></div>
+          <div><dt>degrees</dt><dd>Software engineering, mechanical engineering, mathematics, physics</dd></div>
+        </dl>
+      </div>
+
+      <div class="home-hero__paper">
+        <div class="resume" data-resume data-state="torn">
+
+          <a class="scrap scrap--1" href="#home-contact" aria-label="Résumé piece: name and contact details. Jump to Contact.">
+            <span class="scrap__fibre"></span>
+            <span class="scrap__face">
+              <span class="r-name">Kyle Wharton</span>
+              <span class="r-title">Engineering Consultant &nbsp;|&nbsp; Software &amp; Systems Engineer</span>
+              <span class="r-contact">Grand Junction, CO &nbsp;·&nbsp; kyledwha@gmail.com &nbsp;·&nbsp; (970) 200-7176</span>
+            </span>
+            <span class="flag flag--blue">contact</span>
+          </a>
+
+          <a class="scrap scrap--2" href="#home-about" aria-label="Résumé piece: profile. Jump to About.">
+            <span class="scrap__fibre"></span>
+            <span class="scrap__face">
+              <span class="r-head">Profile</span>
+              <span class="r-p">With a multidisciplinary background spanning software engineering, mechanical design, electronics, fabrication, and automation, I bring a <mark class="hl hl--green">systems-level approach</mark> to improving processes and delivering reliable results.</span>
+            </span>
+            <span class="flag flag--green">about</span>
+            <span class="tape tape--a"></span>
+          </a>
+
+          <a class="scrap scrap--3" href="#home-experience" aria-label="Résumé piece: experience. Jump to Experience.">
+            <span class="scrap__fibre"></span>
+            <span class="scrap__face">
+              <span class="r-head">Experience</span>
+              <span class="r-job"><b>Engineering Consultant</b><i>2024 – Present</i></span>
+              <span class="r-org">GPD Global · Grand Junction, CO</span>
+              <span class="r-li">Commissioned PLC-integrated robotic systems, programmed microcontrollers and wired low and high voltage systems.</span>
+              <span class="r-li">Reduced lead times <mark class="hl hl--blue">30%</mark> and part costs <mark class="hl hl--blue">20%</mark> via additive manufacturing integration.</span>
+              <span class="r-li">Decreased defect rates 25% through workflow and QA optimization.</span>
+              <span class="r-job"><b>Mechanical &amp; Electrical Contractor</b><i>2018 – 2024</i></span>
+              <span class="r-org">Independently employed</span>
+              <span class="r-li">Designed and supported PLC-adjacent control and industrial network infrastructure.</span>
+              <span class="r-li">Deployed <mark class="hl hl--green">100+ IIoT sensors</mark> for real-time monitoring and diagnostics.</span>
+              <span class="r-li">Automated reporting workflows, reducing admin workloads by 40%.</span>
+              <span class="r-li">Engineered renewable energy systems up to 50 kW with integrated monitoring.</span>
+              <span class="r-job"><b>Operations Supervisor</b><i>2007 – 2017</i></span>
+              <span class="r-org">Darden Restaurants Inc.</span>
+              <span class="r-li">Led teams of 50 in high-volume, high-sales operations.</span>
+              <span class="r-li">Trained 100+ employees to corporate standards.</span>
+              <span class="r-li">Improved operational efficiency 15% through structured QA enforcement.</span>
+            </span>
+            <span class="flag flag--blue">experience</span>
+            <span class="tape tape--b"></span>
+          </a>
+
+          <a class="scrap scrap--4" href="#home-education" aria-label="Résumé piece: education and certifications. Jump to Education.">
+            <span class="scrap__fibre"></span>
+            <span class="scrap__face">
+              <span class="r-head">Education</span>
+              <span class="r-job"><b><mark class="hl hl--green">B.S. Software Engineering</mark></b><i>2026</i></span>
+              <span class="r-org">Western Governors University</span>
+              <span class="r-job"><b>A.A.S. Mechanical Engineering</b><i>2016 – 2022</i></span>
+              <span class="r-job"><b>A.S. Mathematics</b><i></i></span>
+              <span class="r-job"><b>A.S. Physics</b><i></i></span>
+              <span class="r-org">Colorado Mesa University</span>
+              <span class="r-head r-head--gap">Certifications</span>
+              <span class="r-p r-p--tight">OSHA 10 Hour General Industry · AWS Solutions Architect · CompTIA Project+ · Axelos ITIL Foundations · Google Cybersecurity · Cursa Electrician Professional</span>
+            </span>
+            <span class="flag flag--green">education</span>
+            <span class="tape tape--c"></span>
+          </a>
+
+          <a class="scrap scrap--5" href="#home-skills" aria-label="Résumé piece: skills. Jump to Skills.">
+            <span class="scrap__fibre"></span>
+            <span class="scrap__face">
+              <span class="r-head">Skills</span>
+              <span class="r-skill"><b>Fabrication</b> CNC and manual machining, mechanical assembly, blueprint reading, welding (MIG, TIG, oxy-acetylene)</span>
+              <span class="r-skill"><b>Controls</b> Industrial robotics, microcontrollers, IIoT sensors, power electronics, renewable systems</span>
+              <span class="r-skill"><b>PLC</b> Allen-Bradley, Rockwell Studio, Siemens TIA Portal</span>
+              <span class="r-skill"><b>Software</b> Python, C, C#, XML, SQL, PHP, Java</span>
+              <span class="r-skill"><b>Networks</b> EtherNet/IP, Modbus TCP and RTU, OPC-UA, MQTT</span>
+            </span>
+            <span class="flag flag--blue">skills</span>
+            <span class="tape tape--d"></span>
+          </a>
+
+        </div>
+        <p class="cap home-hero__hint">One page, five pieces. Each piece jumps to its part of the story below.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ================= about ================= -->
+  <section class="sec" id="home-about" data-title="About" data-keys="profile me summary bio">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="strip strip--a" aria-hidden="true"><span class="strip__fibre"></span><span class="strip__face">Profile</span></div>
+        <span class="kicker">// 01 · about</span>
+        <h2 class="h2">One engineer for the whole machine.</h2>
+      </header>
+      <div class="split">
+        <div class="prose">
+          <p class="lead">With a multidisciplinary background spanning software engineering, mechanical design, electronics, fabrication, and automation, I bring a systems-level approach to improving processes and delivering reliable results.</p>
+          <p>These days that means product service engineering for GPD Global, which builds precision fluid dispensing machines in Grand Junction. I draw the electrical schematic set for the UltraMAX platform, run EMC pre-compliance sweeps, help assemble the technical file, and write the desktop tools that keep documents and file servers within reach.</p>
+          <p>Before that came six years as an independent mechanical and electrical contractor, and ten years leading high-volume operations. The habit that carried over: find where the process leaks, then fix it with whatever discipline it takes.</p>
+        </div>
+        <div>
+          <div class="stats about-stats">
+            <div class="stat stat--green"><span class="stat__n">−30<small>%</small></span><span class="stat__l">lead times, with additive manufacturing</span></div>
+            <div class="stat stat--green"><span class="stat__n">−20<small>%</small></span><span class="stat__l">part costs, same programme</span></div>
+            <div class="stat stat--green"><span class="stat__n">−25<small>%</small></span><span class="stat__l">defect rates, workflow and QA</span></div>
+            <div class="stat stat--blue"><span class="stat__n">100<small>+</small></span><span class="stat__l">IIoT sensors deployed</span></div>
+            <div class="stat stat--blue"><span class="stat__n">50<small>kW</small></span><span class="stat__l">largest renewable system</span></div>
+            <div class="stat stat--blue"><span class="stat__n">−40<small>%</small></span><span class="stat__l">admin workload, automated reporting</span></div>
+          </div>
+          <p class="cap">Figures from the résumé, 2018 to present.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= work ================= -->
+  <section class="sec" id="home-work" data-title="Work" data-keys="projects portfolio tabs disciplines">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="strip strip--b" aria-hidden="true"><span class="strip__fibre"></span><span class="strip__face">Selected work</span></div>
+        <span class="kicker">// 02 · work</span>
+        <h2 class="h2">Four tabs, one workbench.</h2>
+        <p class="lead">Each tab opens a discipline. Most of what is inside was built for GPD Global's dispensing machines; the rest came off my own bench.</p>
+      </header>
+
+      <div class="work-grid">
+        <a class="work-card work-card--green" href="#electrical">
+          <div class="work-card__viz work-card__viz--sheet" aria-hidden="true">
+            <img src="assets/schematics/W05-thumb.png" alt="" loading="lazy" width="360" height="233">
+            <img src="assets/schematics/E04-thumb.png" alt="" loading="lazy" width="360" height="233">
+          </div>
+          <div class="work-card__body">
+            <span class="work-card__file"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>electrical.sch</span>
+            <h3 class="h3">Electrical Engineering</h3>
+            <p>A 24-sheet schematic and wiring set for a dispensing machine, generated from code, plus EMC pre-compliance sweeps from 30&nbsp;MHz to 6&nbsp;GHz.</p>
+            <ul class="work-card__list">
+              <li>UltraMAX 232 schematics, Rev C</li>
+              <li>EMC pre-compliance rig</li>
+              <li>Pump controller replacement study</li>
+            </ul>
+            <span class="work-card__go">Open tab <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+          </div>
+        </a>
+
+        <a class="work-card work-card--blue" href="#software">
+          <div class="work-card__viz work-card__viz--dock" aria-hidden="true">
+            <div class="mini-desk">
+              <div class="mini-win"><i></i><i></i><i></i><i></i></div>
+              <div class="mini-panel"><i></i><i></i><i></i><i></i></div>
+              <div class="mini-dock"><b style="--c:#0F6CBD"></b><b style="--c:#5B5FC7"></b><b class="on" style="--c:#036C70"></b><b style="--c:#7719AA"></b><b style="--c:#6B7078"></b></div>
+              <div class="mini-task"></div>
+            </div>
+          </div>
+          <div class="work-card__body">
+            <span class="work-card__file"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg>software.cs</span>
+            <h3 class="h3">Software Engineering</h3>
+            <p>Document Manager Pro: 28,500 lines of C# that dock Outlook, Teams, SharePoint and the file server to the edge of the screen.</p>
+            <ul class="work-card__list">
+              <li>Document Manager Pro 0.17</li>
+              <li>Drop-in machine-vision layer</li>
+              <li>Schematics generated by Python</li>
+            </ul>
+            <span class="work-card__go">Open tab <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+          </div>
+        </a>
+
+        <a class="work-card work-card--green" href="#mechanical">
+          <div class="work-card__viz work-card__viz--mech" aria-hidden="true">
+            <img src="assets/img/poster-clip.jpg" alt="" loading="lazy" width="640" height="400">
+          </div>
+          <div class="work-card__body">
+            <span class="work-card__file"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg>mechanical.step</span>
+            <h3 class="h3">Mechanical Engineering</h3>
+            <p>Printed parts and build sheets you can spin around: a reinforced HDMI clip, a four-camera inspection scanner and a frame made of 60 railroad ties.</p>
+            <ul class="work-card__list">
+              <li>Reinforced HDMI clip</li>
+              <li>Part inspection scanner</li>
+              <li>Railroad tie house frame</li>
+            </ul>
+            <span class="work-card__go">Open tab <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+          </div>
+        </a>
+
+        <a class="work-card work-card--blue" href="#prototypes">
+          <div class="work-card__viz work-card__viz--gears" aria-hidden="true">
+            <svg viewBox="52 38 216 135" class="mini-gears">
+              <g transform="translate(118 108)"><g class="spin spin--a"><use href="#gear-24"/></g></g>
+              <g transform="translate(190 108)"><g class="spin spin--b"><use href="#gear-12"/></g></g>
+              <g transform="translate(215.71 77.36)"><g class="spin spin--c"><use href="#gear-8"/></g></g>
+            </svg>
+          </div>
+          <div class="work-card__body">
+            <span class="work-card__file"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg>prototypes.lab</span>
+            <h3 class="h3">Prototypes</h3>
+            <p>A snap-bracelet phone built from a Razr 40, a 3D printer that prints capacitors and circuits into the part, and a phone case that charges from a fidget wheel.</p>
+            <ul class="work-card__list">
+              <li>Snap-bracelet phone</li>
+              <li>Component-printing 3D printer</li>
+              <li>Fidget generator case</li>
+            </ul>
+            <span class="work-card__go">Open tab <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= experience ================= -->
+  <section class="sec" id="home-experience" data-title="Experience" data-keys="jobs career history gpd darden contractor">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="strip strip--c" aria-hidden="true"><span class="strip__fibre"></span><span class="strip__face">Experience</span></div>
+        <span class="kicker">// 03 · experience</span>
+        <h2 class="h2">Where the hours went.</h2>
+      </header>
+
+      <ol class="timeline">
+        <li class="job">
+          <div class="job__when">
+            <span class="job__dates">2024 – now</span>
+            <span class="job__org">GPD Global</span>
+            <span class="job__place">Grand Junction, CO</span>
+          </div>
+          <div class="job__what">
+            <h3 class="h3">Engineering Consultant <span class="job__tag">product service engineering</span></h3>
+            <ul class="bullets">
+              <li>Commissioned PLC-integrated robotic systems, programmed microcontrollers and wired low and high voltage systems.</li>
+              <li>Reduced lead times 30% and part costs 20% by bringing additive manufacturing into production.</li>
+              <li>Decreased defect rates 25% through workflow and QA optimization.</li>
+              <li>Now: the UltraMAX electrical schematic set, EMC pre-compliance testing, technical file documentation, and the team's desktop tools.</li>
+            </ul>
+            <div class="job__diffs">
+              <span class="diff"><b>−30%</b> lead time</span>
+              <span class="diff"><b>−20%</b> part cost</span>
+              <span class="diff"><b>−25%</b> defects</span>
+            </div>
+            <div class="job__links">
+              <a class="chip chip--blue" href="#electrical-schematics">UltraMAX 232 schematics <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+              <a class="chip chip--blue" href="#software-dmp">Document Manager Pro <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+              <a class="chip chip--blue" href="#electrical-emc">EMC pre-compliance <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+            </div>
+          </div>
+        </li>
+
+        <li class="job">
+          <div class="job__when">
+            <span class="job__dates">2018 – 2024</span>
+            <span class="job__org">Independent</span>
+            <span class="job__place">Western Colorado</span>
+          </div>
+          <div class="job__what">
+            <h3 class="h3">Mechanical &amp; Electrical Contractor</h3>
+            <ul class="bullets">
+              <li>Designed and supported PLC-adjacent control and industrial network infrastructure.</li>
+              <li>Deployed 100+ IIoT sensors for real-time monitoring and diagnostics.</li>
+              <li>Automated reporting workflows, reducing admin workloads by 40%.</li>
+              <li>Engineered renewable energy systems up to 50 kW with integrated monitoring.</li>
+            </ul>
+            <div class="job__diffs">
+              <span class="diff diff--blue"><b>100+</b> IIoT sensors</span>
+              <span class="diff diff--blue"><b>50 kW</b> renewables</span>
+              <span class="diff"><b>−40%</b> admin workload</span>
+            </div>
+          </div>
+        </li>
+
+        <li class="job">
+          <div class="job__when">
+            <span class="job__dates">2007 – 2017</span>
+            <span class="job__org">Darden Restaurants Inc.</span>
+            <span class="job__place"></span>
+          </div>
+          <div class="job__what">
+            <h3 class="h3">Operations Supervisor</h3>
+            <ul class="bullets">
+              <li>Led teams of 50 in high-volume, high-sales operations.</li>
+              <li>Trained 100+ employees to corporate standards.</li>
+              <li>Improved operational efficiency 15% through structured QA enforcement.</li>
+            </ul>
+            <div class="job__diffs">
+              <span class="diff diff--blue"><b>50</b> person teams</span>
+              <span class="diff diff--blue"><b>100+</b> people trained</span>
+              <span class="diff"><b>+15%</b> efficiency</span>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ================= education ================= -->
+  <section class="sec" id="home-education" data-title="Education" data-keys="degrees university certifications wgu cmu">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="strip strip--d" aria-hidden="true"><span class="strip__fibre"></span><span class="strip__face">Education</span></div>
+        <span class="kicker">// 04 · education</span>
+        <h2 class="h2">Four degrees, four fields.</h2>
+      </header>
+      <div class="split split--wide-left">
+        <ul class="degrees">
+          <li class="degree degree--lead">
+            <span class="degree__lvl">B.S.</span>
+            <div>
+              <h3 class="h3">Software Engineering</h3>
+              <p>Western Governors University</p>
+            </div>
+            <span class="degree__yr">2026</span>
+          </li>
+          <li class="degree">
+            <span class="degree__lvl">A.A.S.</span>
+            <div>
+              <h3 class="h3">Mechanical Engineering</h3>
+              <p>Colorado Mesa University</p>
+            </div>
+            <span class="degree__yr">2016 – 2022</span>
+          </li>
+          <li class="degree">
+            <span class="degree__lvl">A.S.</span>
+            <div>
+              <h3 class="h3">Mathematics</h3>
+              <p>Colorado Mesa University</p>
+            </div>
+            <span class="degree__yr"></span>
+          </li>
+          <li class="degree">
+            <span class="degree__lvl">A.S.</span>
+            <div>
+              <h3 class="h3">Physics</h3>
+              <p>Colorado Mesa University</p>
+            </div>
+            <span class="degree__yr"></span>
+          </li>
+        </ul>
+        <div class="card certs">
+          <span class="kicker">// certifications</span>
+          <ul class="certs__list">
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>OSHA 10 Hour General Industry</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>AWS Solutions Architect</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>CompTIA Project+</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Axelos ITIL Foundations</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Google Cybersecurity</li>
+            <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg>Cursa Electrician Professional</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= skills ================= -->
+  <section class="sec" id="home-skills" data-title="Skills" data-keys="tools stack languages plc welding machining">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="strip strip--e" aria-hidden="true"><span class="strip__fibre"></span><span class="strip__face">Skills</span></div>
+        <span class="kicker">// 05 · skills</span>
+        <h2 class="h2">The toolbox.</h2>
+      </header>
+      <div class="skills">
+        <div class="skill-row">
+          <h3 class="skill-row__name"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg>Fabrication</h3>
+          <ul class="chips">
+            <li class="chip">CNC machining</li><li class="chip">Manual machining</li><li class="chip">Mechanical assembly</li><li class="chip">Blueprint reading</li><li class="chip">MIG welding</li><li class="chip">TIG welding</li><li class="chip">Oxy-acetylene</li><li class="chip">3D printing</li>
+          </ul>
+        </div>
+        <div class="skill-row">
+          <h3 class="skill-row__name"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>Electrical and controls</h3>
+          <ul class="chips">
+            <li class="chip">Industrial robotics</li><li class="chip">Microcontrollers</li><li class="chip">IIoT sensors</li><li class="chip">Power electronics</li><li class="chip">Renewable systems</li><li class="chip">AutoCAD Electrical</li><li class="chip">EMC pre-compliance</li>
+          </ul>
+        </div>
+        <div class="skill-row">
+          <h3 class="skill-row__name"><svg class="ico" aria-hidden="true"><use href="#i-chip"/></svg>PLC platforms</h3>
+          <ul class="chips">
+            <li class="chip">Allen-Bradley</li><li class="chip">Rockwell Studio</li><li class="chip">Siemens TIA Portal</li>
+          </ul>
+        </div>
+        <div class="skill-row">
+          <h3 class="skill-row__name"><svg class="ico" aria-hidden="true"><use href="#i-wave"/></svg>Industrial networks</h3>
+          <ul class="chips">
+            <li class="chip">EtherNet/IP</li><li class="chip">Modbus TCP</li><li class="chip">Modbus RTU</li><li class="chip">OPC-UA</li><li class="chip">MQTT</li>
+          </ul>
+        </div>
+        <div class="skill-row">
+          <h3 class="skill-row__name"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg>Software</h3>
+          <ul class="chips">
+            <li class="chip">Python</li><li class="chip">C# / .NET</li><li class="chip">C</li><li class="chip">SQL</li><li class="chip">Java</li><li class="chip">PHP</li><li class="chip">XML / DITA</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= contact ================= -->
+  <section class="sec contact" id="home-contact" data-title="Contact" data-keys="email phone hire reach">
+    <div class="wrap">
+      <header class="sec-head">
+        <div class="strip strip--f" aria-hidden="true"><span class="strip__fibre"></span><span class="strip__face">Contact</span></div>
+        <span class="kicker">// 06 · contact</span>
+        <h2 class="h1 contact__title">Got a machine that needs sorting out?</h2>
+        <p class="lead">Schematics that need redrawing, a process that leaks time, a tool nobody has built yet. Send a note and say what is on the bench.</p>
+      </header>
+      <ul class="contact__rows">
+        <li>
+          <span class="contact__k"><svg class="ico" aria-hidden="true"><use href="#i-mail"/></svg>email</span>
+          <a class="contact__v" href="mailto:kyledwha@gmail.com">kyledwha@gmail.com</a>
+          <button class="btn btn--sm" type="button" data-copy="kyledwha@gmail.com" data-copy-label="Email address" data-contact="email"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+        </li>
+        <li>
+          <span class="contact__k"><svg class="ico" aria-hidden="true"><use href="#i-phone"/></svg>phone</span>
+          <a class="contact__v" href="tel:+19702007176">(970) 200-7176</a>
+          <button class="btn btn--sm" type="button" data-copy="(970) 200-7176" data-copy-label="Phone number" data-contact="phone"><svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button>
+        </li>
+        <li>
+          <span class="contact__k"><svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg>base</span>
+          <span class="contact__v">Grand Junction, Colorado</span>
+          <span class="contact__time mono"><span data-contact-time></span></span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <nav class="next-tab" aria-label="Next tab">
+    <div class="wrap">
+      <a href="#electrical"><span><small>// next tab</small><strong>Electrical Engineering</strong></span><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    </div>
+  </nav>
+
+  <footer class="colophon">
+    <div class="wrap">
+      <span>© 2026 Kyle Wharton · Wharton Creative</span>
+      <span>Plain HTML, CSS and JavaScript. No trackers, no cookies.</span>
+    </div>
+  </footer>
+</section>
+
+<section class="page" id="electrical" role="tabpanel" aria-labelledby="tab-electrical" tabindex="-1">
+
+  <div class="sec sec--flush hero" id="electrical-top" data-title="Electrical Engineering" data-keys="overview intro">
+    <div class="wrap">
+      <span class="hero__file"><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg>electrical.sch</span>
+      <h1 class="h1">Electrical<br>Engineering</h1>
+      <p class="lead">Machine schematics, wiring diagrams, controls and EMC pre-compliance for precision dispensing equipment. I draw the set, and I write the code that draws it, so a design change is a rerun instead of a week at the drafting table.</p>
+      <div class="stats">
+        <div class="stat stat--blue"><span class="stat__n">24</span><span class="stat__l">sheets in the UltraMAX 232 set</span></div>
+        <div class="stat"><span class="stat__n">12</span><span class="stat__l">source schematics merged</span></div>
+        <div class="stat stat--green"><span class="stat__n">7<small>days</small></span><span class="stat__l">from Rev A to Rev C</span></div>
+        <div class="stat"><span class="stat__n">30<small>MHz</small>–6<small>GHz</small></span><span class="stat__l">EMC pre-compliance sweep</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= schematic set ================= -->
+  <section class="sec" id="electrical-schematics" data-title="UltraMAX 232 schematic set" data-keys="schematics wiring diagrams sheets autocad electrical drawings">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 01 · the drawing set</span>
+        <h2 class="h2">UltraMAX 232 electrical schematics, Rev C</h2>
+        <p class="lead">The full electrical set for a dispensing system: fourteen schematic sheets and ten wiring diagrams in AutoCAD Electrical 2027. Pick a sheet. They are shown here in the site's colours, with fine print left small and the written notes softened on purpose.</p>
+      </header>
+
+      <div class="sheets" data-sheets>
+        <div class="sheets__list" data-sheet-list aria-label="Sheets in the set"></div>
+        <div class="sheets__view pane">
+          <div class="pane__bar">
+            <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg><span data-sheet-title>UMX-232-E05 · Motion control: controller, X and Y1 axes</span></span>
+            <span data-sheet-count>sheet 6 of 24</span>
+            <button class="btn btn--sm" type="button" data-sheet-prev aria-label="Previous sheet"><svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+            <button class="btn btn--sm" type="button" data-sheet-next aria-label="Next sheet"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+            <button class="btn btn--sm" type="button" data-sheet-zoom><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg><span>Full screen</span></button>
+          </div>
+          <button class="sheets__stage" type="button" data-sheet-stage aria-label="Open this sheet full screen">
+            <img data-sheet-img src="assets/schematics/E05.png" alt="Sheet E05, Motion control: component boxes with pin rows, wire stubs and destination references inside a zoned border with a title block." width="1280" height="828">
+            <span class="sheets__missing" data-sheet-missing hidden></span>
+            <span class="sheets__loupe" data-sheet-loupe aria-hidden="true"></span>
+            <span class="sheets__hint" aria-hidden="true"><span class="sheets__hint-fine">move to magnify · </span>click for full screen</span>
+          </button>
+          <p class="sheets__note" data-sheet-note>The four-axis motion controller, with the X and Y1 axes.</p>
+        </div>
+      </div>
+
+      <div class="revlog">
+        <span class="kicker">// revision history, from the title block</span>
+        <ol class="revlog__list">
+          <li><span class="revlog__rev">C</span><span class="revlog__date">2026-12-17</span><span class="revlog__msg">Redrawn: new layout, ARCH sheets, removed parts deleted</span></li>
+          <li><span class="revlog__rev">B</span><span class="revlog__date">2026-12-14</span><span class="revlog__msg">Catalog data from the ERP bill of materials, sixth power supply added</span></li>
+          <li><span class="revlog__rev">A</span><span class="revlog__date">2026-12-10</span><span class="revlog__msg">Initial AutoCAD Electrical conversion from Fusion Electronics</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= how to read ================= -->
+  <section class="sec" id="electrical-reading" data-title="How to read the set" data-keys="conventions wire numbers cross reference legend symbols zones">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 02 · conventions</span>
+        <h2 class="h2">How to read the set</h2>
+        <p class="lead">A schematic is only useful if a technician can follow one wire from a terminal to the other end of the machine. Every sheet uses the same six ideas.</p>
+      </header>
+
+      <div class="anatomy">
+        <figure class="anatomy__fig pane">
+          <div class="pane__bar"><span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-sheet"/></svg>one device, as drawn on an E sheet</span><span class="honest">illustrative example</span></div>
+          <svg class="anatomy__svg" viewBox="0 0 520 320" role="img" aria-label="A relay drawn as a box with a tag, description, pin rows, wire stubs, wire numbers and destination references. Six numbered callouts match the list beside it.">
+            <!-- zone rulers -->
+            <g class="an-rule">
+              <path d="M0 22H520M22 0V320"/>
+              <path d="M190 0V22M356 0V22M0 120H22M0 220H22"/>
+              <text x="106" y="15">3</text><text x="273" y="15">4</text><text x="438" y="15">5</text>
+              <text x="11" y="75">C</text><text x="11" y="174">D</text><text x="11" y="274">E</text>
+            </g>
+            <!-- the device -->
+            <g class="an-box">
+              <rect x="190" y="50" width="140" height="222"/>
+              <path d="M190 106H330"/>
+            </g>
+            <g class="an-hot" data-an="1"><text class="an-tag" x="200" y="79">K9</text></g>
+            <g class="an-hot" data-an="2"><text class="an-desc" x="200" y="96">RELAY DPDT 24 VDC</text></g>
+            <!-- pins -->
+            <g class="an-hot" data-an="3">
+              <text class="an-pin" x="198" y="146">A1</text><text class="an-pin" x="198" y="190">A2</text>
+              <text class="an-pin an-pin--r" x="322" y="146">11</text><text class="an-pin an-pin--r" x="322" y="190">12</text><text class="an-pin an-pin--r" x="322" y="234">14</text>
+            </g>
+            <!-- stubs -->
+            <g class="an-hot an-wire" data-an="4">
+              <path d="M190 142H135"/><path d="M190 186H135"/>
+              <path d="M330 142H385"/><path d="M330 186H385"/><path d="M330 230H385"/>
+            </g>
+            <!-- wire numbers -->
+            <g class="an-hot" data-an="5">
+              <text class="an-num" x="147" y="136">4016</text><text class="an-num" x="147" y="180">4017</text>
+              <text class="an-num" x="342" y="136">4021</text><text class="an-num" x="342" y="180">4022</text><text class="an-num" x="342" y="224">4023</text>
+            </g>
+            <!-- destinations -->
+            <g class="an-hot" data-an="6">
+              <text class="an-ref an-ref--l" x="129" y="146">SR1:13 (E04/B2)</text><text class="an-ref an-ref--l" x="129" y="190">PS1:0V (E03/C6)</text>
+              <text class="an-ref" x="391" y="146">PAC:DI3 (E05/C3)</text><text class="an-ref" x="391" y="190">LT1:2 (E10/D4)</text><text class="an-ref" x="391" y="234">SV3:1 (E08/B7)</text>
+            </g>
+            <!-- callout badges -->
+            <g class="an-badge" data-an="1"><circle cx="247" cy="72" r="10"/><text x="247" y="76">1</text></g>
+            <g class="an-badge" data-an="2"><circle cx="314" cy="92" r="10"/><text x="314" y="96">2</text></g>
+            <g class="an-badge" data-an="3"><circle cx="226" cy="216" r="10"/><text x="226" y="220">3</text></g>
+            <g class="an-badge" data-an="4"><circle cx="162" cy="208" r="10"/><text x="162" y="212">4</text></g>
+            <g class="an-badge" data-an="5"><circle cx="356" cy="258" r="10"/><text x="356" y="262">5</text></g>
+            <g class="an-badge" data-an="6"><circle cx="440" cy="118" r="10"/><text x="440" y="122">6</text></g>
+          </svg>
+          <figcaption class="anatomy__cap">Point at a number, or tap it, to light up that part of the drawing. The tags and wire numbers in this example are invented.</figcaption>
+        </figure>
+
+        <ol class="anatomy__list" data-anatomy>
+          <li data-an="1" tabindex="0"><b>Device tag</b><span>Family letters plus a number. K is a relay, CB a breaker, SV a valve. The legend on sheet E00 lists every family.</span></li>
+          <li data-an="2" tabindex="0"><b>Description and part number</b><span>What the device is, pulled from the bill of materials so the drawing and the purchasing record agree.</span></li>
+          <li data-an="3" tabindex="0"><b>Pin rows</b><span>One row per terminal on the real part, numbered the way the part is marked.</span></li>
+          <li data-an="4" tabindex="0"><b>Wire stubs</b><span>Schematic sheets draw a short stub at each pin instead of a long line across the page. The wiring sheets draw the same connection as a continuous wire.</span></li>
+          <li data-an="5" tabindex="0"><b>Wire numbers</b><span>The first digits are the sheet, the last three count up. Wire 4016 is wire 16 on sheet E04.</span></li>
+          <li data-an="6" tabindex="0"><b>Destination</b><span>Where the other end lands: device, pin, then sheet and zone. SR1:13 (E04/B2) means pin 13 of SR1, on sheet E04, zone B2.</span></li>
+        </ol>
+      </div>
+
+      <div class="grid grid--2 decoders">
+        <div class="pane decoder" data-wire-decoder>
+          <div class="pane__bar"><span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-wave"/></svg>wire number decoder</span></div>
+          <div class="pane__body">
+            <label class="decoder__label" for="wire-in">Type a wire number</label>
+            <div class="decoder__row">
+              <input class="decoder__input" id="wire-in" type="text" inputmode="numeric" maxlength="5" value="4016" autocomplete="off" data-wire-input>
+              <div class="chips" aria-label="Examples">
+                <button class="chip" type="button" data-wire-example="2004">2004</button>
+                <button class="chip" type="button" data-wire-example="5107">5107</button>
+                <button class="chip" type="button" data-wire-example="10023">10023</button>
+              </div>
+            </div>
+            <div class="decoder__out" data-wire-out aria-live="polite">
+              <span class="decoder__digits"><b class="tok-v">4</b><b class="tok-n">016</b></span>
+              <span class="decoder__read">Sheet <strong>E04</strong>, Safety circuit. Wire <strong>16</strong> on that sheet.</span>
+            </div>
+            <button class="btn btn--sm" type="button" data-wire-open hidden><span>Open that sheet</span><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></button>
+          </div>
+        </div>
+
+        <div class="pane decoder" data-ref-decoder>
+          <div class="pane__bar"><span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-symbol"/></svg>destination decoder</span></div>
+          <div class="pane__body">
+            <label class="decoder__label" for="ref-in">Type a destination reference</label>
+            <div class="decoder__row">
+              <input class="decoder__input decoder__input--wide" id="ref-in" type="text" value="PAC:DI3 (E05/C3)" autocomplete="off" spellcheck="false" data-ref-input>
+            </div>
+            <div class="decoder__split">
+              <div class="decoder__out" data-ref-out aria-live="polite">
+                <span class="decoder__read">Device <strong>PAC</strong>, pin <strong>DI3</strong>.<br>Sheet <strong>E05</strong>, zone <strong>C3</strong>.</span>
+              </div>
+              <svg class="zonegrid" viewBox="0 0 132 92" data-zonegrid role="img" aria-label="Sheet zone grid: 12 columns and rows A to H, with the decoded zone highlighted."></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid grid--2 legend-grid">
+        <div>
+          <span class="kicker">// device families on the legend sheet</span>
+          <ul class="families">
+            <li><b>CB</b>circuit breaker</li><li><b>CR</b>relay, contactor, safety relay</li><li><b>PB</b>pushbutton, E-stop</li><li><b>SS / DS</b>switch, disconnect, door switch</li>
+            <li><b>MO</b>motor, brake</li><li><b>DI</b>diode</li><li><b>RE</b>resistor, thermistor, filter</li><li><b>XF</b>transformer</li>
+            <li><b>PW</b>power supply</li><li><b>SV</b>solenoid or proportional valve</li><li><b>CQ</b>connector, cable plug</li><li><b>LT</b>light, stack light</li>
+            <li><b>PLC</b>controller, fieldbus I/O</li><li><b>DN</b>network device</li><li><b>PX / EN</b>sensor, encoder</li><li><b>PN</b>pneumatic component</li><li><b>TRMS</b>terminal, distribution</li>
+          </ul>
+        </div>
+        <div>
+          <span class="kicker">// colours and voltages</span>
+          <ul class="wirecodes">
+            <li><i style="--w:#8a5a2b"></i><b>BRN</b><span>L1</span></li>
+            <li><i style="--w:#2f6fd6"></i><b>BLU</b><span>L2 / N</span></li>
+            <li><i class="wirecodes__pe"></i><b>GRN/YEL</b><span>protective earth</span></li>
+          </ul>
+          <dl class="kv">
+            <dt>control</dt><dd>24 VDC</dd>
+            <dt>AC</dt><dd>240 VAC downstream of the transformer</dd>
+            <dt>sheet size</dt><dd>ARCH D, printed as an 11 × 17 book</dd>
+            <dt>E sheets</dt><dd>schematic view: stubs, numbers, destinations</dd>
+            <dt>W sheets</dt><dd>wiring view: continuous wires, a dot is a junction</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= pipeline ================= -->
+  <section class="sec" id="electrical-pipeline" data-title="Schematics as code" data-keys="python pipeline generator fusion dwg dxf bom automation">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 03 · how the set is made</span>
+        <h2 class="h2">Schematics as code</h2>
+        <p class="lead">Nobody placed those component boxes by hand. A Python pipeline reads the design sources, builds one model of the machine and draws every sheet from it. That is why three revisions fit in one week.</p>
+      </header>
+
+      <ol class="flow">
+        <li class="flow__step">
+          <span class="flow__n">01</span>
+          <h3 class="h3">Sources</h3>
+          <p>12 Fusion Electronics schematics, the ERP bill of materials export and about 47 cable build sheets.</p>
+          <span class="flow__io">.sch · .csv · .xlsx</span>
+        </li>
+        <li class="flow__step">
+          <span class="flow__n">02</span>
+          <h3 class="h3">One model</h3>
+          <p>Every part, pin and net goes into a single model. Each part is reconciled against the bill of materials and flagged: confirmed, found, matched by description, or missing.</p>
+          <span class="flow__io">parts · pins · nets</span>
+        </li>
+        <li class="flow__step">
+          <span class="flow__n">03</span>
+          <h3 class="h3">Schematic sheets</h3>
+          <p>Devices are assigned to sheets and zones. Pin stubs, wire numbers and destination references are generated, not typed.</p>
+          <span class="flow__io">E00 to E13</span>
+        </li>
+        <li class="flow__step">
+          <span class="flow__n">04</span>
+          <h3 class="h3">Wiring sheets</h3>
+          <p>The same model is drawn a second time as continuous wires, so the wiring view can never drift from the schematic.</p>
+          <span class="flow__io">W01 to W10</span>
+        </li>
+        <li class="flow__step">
+          <span class="flow__n">05</span>
+          <h3 class="h3">Deliverables</h3>
+          <p>DXF and DWG drawings in an AutoCAD Electrical project, plus the 11 × 17 PDF book that goes to the floor.</p>
+          <span class="flow__io">.dwg · .wdp · .pdf</span>
+        </li>
+      </ol>
+
+      <div class="grid grid--3 flow-facts">
+        <div class="card"><h3 class="h3">A redraw is a rerun</h3><p>Rev C changed the layout of every sheet and removed deleted parts. With the model in code, that was a change to the generator, not 24 manual edits.</p></div>
+        <div class="card"><h3 class="h3">The BOM is part of the drawing</h3><p>Sheets E12 and E13 carry the bill of materials with a status on every line, so a part that is missing from the ERP is visible on the print.</p></div>
+        <div class="card"><h3 class="h3">Two views, one truth</h3><p>Wire numbers on the W sheets match the E sheets because both come from the same nets. There is nothing to keep in sync.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EMC ================= -->
+  <section class="sec" id="electrical-emc" data-title="EMC pre-compliance rig" data-keys="emissions hackrf sdr antenna radiated spectrum ce test">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 04 · radiated emissions</span>
+        <h2 class="h2">EMC pre-compliance, before the test lab finds it</h2>
+        <p class="lead">A software-defined radio, two antennas and a repeatable scan plan. The goal is to walk into the accredited lab already knowing where the machine is loud.</p>
+      </header>
+
+      <div class="split split--even emc">
+        <div class="pane emc__rig" data-emc>
+          <div class="pane__bar">
+            <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-wave"/></svg>scan plan · top view</span>
+            <span class="honest">diagram, not to scale</span>
+          </div>
+          <div class="emc__stage">
+            <svg class="emc__svg" viewBox="0 0 400 300" role="img" aria-label="Top view of the machine with the measurement antenna one metre from the selected face.">
+              <g class="emc-ring"><circle cx="200" cy="150" r="118"/></g>
+              <g class="emc-dut">
+                <rect x="150" y="100" width="100" height="100" rx="6"/>
+                <text x="200" y="149">machine</text>
+                <text class="emc-sub" x="200" y="163">under test</text>
+                <text class="emc-face" x="200" y="193">front</text><text class="emc-face" x="200" y="114">rear</text>
+                <text class="emc-face" transform="translate(240 150) rotate(90)">right</text><text class="emc-face" transform="translate(160 150) rotate(-90)">left</text>
+              </g>
+              <g class="emc-ant" data-emc-ant transform="rotate(0 200 150)">
+                <path class="emc-edge" d="M162 200H238"/>
+                <path class="emc-dist" d="M200 204V252"/>
+                <path class="emc-tick" d="M194 204H206M194 252H206"/>
+                <text class="emc-dim" x="212" y="232">1.00 m</text>
+                <g transform="translate(200 268)" data-emc-glyph>
+                  <circle class="emc-cone" r="9"/><circle r="3"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div class="emc__controls">
+            <div class="emc__ctl"><span>face</span>
+              <div class="seg" role="group" aria-label="Machine face">
+                <button type="button" data-emc-face="front" aria-pressed="true">Front</button><button type="button" data-emc-face="right" aria-pressed="false">Right</button><button type="button" data-emc-face="rear" aria-pressed="false">Rear</button><button type="button" data-emc-face="left" aria-pressed="false">Left</button>
+              </div>
+            </div>
+            <div class="emc__ctl"><span>polarisation</span>
+              <div class="seg" role="group" aria-label="Antenna polarisation">
+                <button type="button" data-emc-pol="vertical" aria-pressed="true">Vertical</button><button type="button" data-emc-pol="horizontal" aria-pressed="false">Horizontal</button>
+              </div>
+            </div>
+            <div class="emc__ctl"><span>antenna</span>
+              <div class="seg" role="group" aria-label="Antenna type">
+                <button type="button" data-emc-kind="biconical" aria-pressed="true">Biconical</button><button type="button" data-emc-kind="logperiodic" aria-pressed="false">Log-periodic</button>
+              </div>
+            </div>
+          </div>
+          <p class="emc__readout" data-emc-readout aria-live="polite">Front face, vertical, biconical antenna: one 60 second background scan with the machine off, then one with the machine running its high-activity cycle.</p>
+        </div>
+
+        <div class="emc__notes">
+          <dl class="kv">
+            <dt>receiver</dt><dd>HackRF One software-defined radio, swept</dd>
+            <dt>span</dt><dd>30 MHz to 6 GHz in 1 MHz bins</dd>
+            <dt>dwell</dt><dd>60 seconds per scan, about 120 sweeps</dd>
+            <dt>antennas</dt><dd>biconical and log-periodic at 1.00 m</dd>
+            <dt>positions</dt><dd>four faces, two polarisations each</dd>
+            <dt>logged</dt><dd>35 scans in the first week of December 2026</dd>
+          </dl>
+          <h3 class="h3 emc__h">Three kinds of scan</h3>
+          <ul class="bullets">
+            <li><strong>Background.</strong> Machine off, so the room's own noise is on record first.</li>
+            <li><strong>High activity.</strong> Motion and dispensing together, always the same board and recipe, so two scans can be compared.</li>
+            <li><strong>Ambient events.</strong> A phone call, a light switched on, people walking through. Captured on purpose, to learn what is not the machine.</li>
+          </ul>
+          <p class="note note--green"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg><span>Pre-compliance is a screening step. It does not replace measurements in an accredited lab, and no machine spectra are published here.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= pump controller ================= -->
+  <section class="sec" id="electrical-pump" data-title="Pump controller replacement study" data-keys="pump board raspberry pi plc io modbus trade study hardware">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 05 · trade study</span>
+        <h2 class="h2">Replacing a custom controller board with parts off the shelf</h2>
+        <p class="lead">A dispense pump controller runs on a custom board. This study asks whether stock industrial hardware can do the same job: it counts the I/O, maps the interfaces and compares four ways to build it.</p>
+      </header>
+
+      <div class="stats pump-stats">
+        <div class="stat stat--blue"><span class="stat__n">267</span><span class="stat__l">Modbus TCP registers mapped</span></div>
+        <div class="stat"><span class="stat__n">≈ 150</span><span class="stat__l">HTTP commands catalogued</span></div>
+        <div class="stat"><span class="stat__n">7</span><span class="stat__l">touch screens to port</span></div>
+        <div class="stat stat--green"><span class="stat__n">4</span><span class="stat__l">hardware options compared</span></div>
+      </div>
+
+      <div class="table-wrap pump-table">
+        <table class="table">
+          <thead>
+            <tr><th scope="col">The board must provide</th><th scope="col">Pi 5 + HATs <span class="chip chip--green">recommended</span></th><th scope="col">ESP32 PLC</th><th scope="col">Arduino Opta</th><th scope="col">Revolution Pi</th></tr>
+          </thead>
+          <tbody data-pump-table>
+            <tr><th scope="row">16 isolated inputs</th><td class="cov cov--f">16 opto</td><td class="cov cov--f">21 opto</td><td class="cov cov--p">40, not isolated</td><td class="cov cov--f">16 DI</td></tr>
+            <tr><th scope="row">18 switched outputs</th><td class="cov cov--f">16 SSR + 4 open-drain</td><td class="cov cov--p">15 + relay board</td><td class="cov cov--f">4 relays + 16 SSR</td><td class="cov cov--f">16 DO + spare</td></tr>
+            <tr><th scope="row">8 analog inputs</th><td class="cov cov--p">16, 12-bit</td><td class="cov cov--p">16, 11-bit</td><td class="cov cov--f">12, 16-bit</td><td class="cov cov--f">8, 16-bit</td></tr>
+            <tr><th scope="row">4 analog outputs</th><td class="cov cov--p">8, 0–10 V</td><td class="cov cov--p">9, 0–10 V</td><td class="cov cov--f">4, 0–10 V</td><td class="cov cov--f">4, ±10 V</td></tr>
+            <tr><th scope="row">2 RTD channels</th><td class="cov cov--f">8-channel HAT</td><td class="cov cov--p">add-on boards</td><td class="cov cov--f">4 × PT100</td><td class="cov cov--f">4</td></tr>
+            <tr><th scope="row">RS-232 to the servo drive</th><td class="cov cov--f">USB adapters</td><td class="cov cov--f">built in</td><td class="cov cov--p">converter</td><td class="cov cov--f">USB adapters</td></tr>
+            <tr><th scope="row">Ethernet host link</th><td class="cov cov--f">Linux</td><td class="cov cov--f">built in</td><td class="cov cov--f">built in</td><td class="cov cov--f">built in</td></tr>
+            <tr><th scope="row">Touchscreen</th><td class="cov cov--f">native 7 inch</td><td class="cov cov--p">separate panel</td><td class="cov cov--p">separate panel</td><td class="cov cov--p">HDMI panel</td></tr>
+            <tr class="pump-cost"><th scope="row">Relative parts cost</th><td><span class="bar" style="--v:34.5%"></span>1.0×</td><td><span class="bar" style="--v:26.3%"></span>0.8×</td><td><span class="bar" style="--v:49.1%"></span>1.4×</td><td><span class="bar" style="--v:100%"></span>2.9×</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="cap"><b>Filled marker</b> meets the requirement as is. <b>Hollow marker</b> meets it with a caveat or an add-on.</p>
+
+      <div class="split pump-why">
+        <div class="prose">
+          <h3 class="h3">Why the Pi 5 stack</h3>
+          <p>It is the only option with a native touchscreen, and Linux makes the two host protocols, Modbus TCP and HTTP, a library call instead of a firmware project. I2C and SPI on the header mean the I/O boards simply stack.</p>
+          <p>What to watch: 12-bit analog, and outputs that are 0 to 10 V only. Whether that is good enough is the first thing the bench rig has to prove.</p>
+        </div>
+        <ol class="plan">
+          <li><b>Bench rig</b><span>1 to 2 weeks</span></li>
+          <li><b>Port the control logic</b><span>4 to 6 weeks</span></li>
+          <li><b>Port the seven screens</b><span>1 to 2 weeks</span></li>
+          <li><b>Side-by-side test against the original</b><span>then decide</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= reference mat ================= -->
+  <section class="sec" id="electrical-reference" data-title="Control panel reference sheet" data-keys="desk mat mousepad plc reference symbols ladder sop autocad">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 06 · for the bench</span>
+        <h2 class="h2">The panel reference that lives under the keyboard</h2>
+        <p class="lead">A 32 × 12 inch desk mat with fifteen panels, from power distribution and PLC architecture to ladder logic and wire colour codes. Everything a panel builder looks up twice a week, in one place.</p>
+      </header>
+      <button class="matfig" type="button" data-lightbox="assets/img/ee-reference-mat.png" data-lb-title="Electrical and PLC control panel reference" data-lb-cap="Desk mat, 32 × 12 inches, fifteen panels." aria-label="Open the reference sheet full screen">
+        <img src="assets/img/ee-reference-mat-sm.png" alt="A wide dark reference sheet titled Electrical and PLC Control Panel Reference, with fifteen panels covering power supply, PLC architecture, control circuits, motor control, sensors, relays, I/O, analog signals, networks, valves, ladder logic, symbols, wire colours, PLC memory and safety." loading="lazy" width="1152" height="432">
+        <span class="matfig__zoom"><svg class="ico" aria-hidden="true"><use href="#i-expand"/></svg>Full screen</span>
+      </button>
+      <div class="grid grid--2 mat-notes">
+        <div class="card"><h3 class="h3">Fifteen panels</h3><p>Power supply and circuit protection, PLC architecture, a typical control circuit, contactors and motor control, sensors, relays, I/O connections, analog signals, networks, valves, ladder logic, an IEC and ANSI symbol legend, wire colours, PLC memory areas and a safety checklist.</p></div>
+        <div class="card"><h3 class="h3">Drafting procedures to match</h3><p>The same thinking went into AutoCAD Electrical procedures for the team: step-by-step SOPs and a two-sided quick reference, so the next drawing follows the same conventions as this set.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= field ================= -->
+  <section class="sec" id="electrical-field" data-title="Field background" data-keys="plc commissioning iiot sensors renewable networks allen-bradley siemens">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 07 · before the drawings</span>
+        <h2 class="h2">Hands-on electrical work</h2>
+      </header>
+      <div class="grid grid--4 field">
+        <div class="card"><svg class="ico field__ico" aria-hidden="true"><use href="#i-chip"/></svg><h3 class="h3">Commissioning</h3><p>PLC-integrated robotic systems commissioned, microcontrollers programmed, low and high voltage systems wired.</p></div>
+        <div class="card"><svg class="ico field__ico" aria-hidden="true"><use href="#i-wave"/></svg><h3 class="h3">Sensing and networks</h3><p>More than 100 IIoT sensors deployed for live monitoring, over EtherNet/IP, Modbus TCP and RTU, OPC-UA and MQTT.</p></div>
+        <div class="card"><svg class="ico field__ico" aria-hidden="true"><use href="#i-bolt"/></svg><h3 class="h3">Power</h3><p>Renewable energy systems engineered up to 50 kW, with integrated monitoring.</p></div>
+        <div class="card"><svg class="ico field__ico" aria-hidden="true"><use href="#i-layers"/></svg><h3 class="h3">Platforms</h3><p>Allen-Bradley with Rockwell Studio, and Siemens with TIA Portal.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-tab" aria-label="Next tab">
+    <div class="wrap">
+      <a href="#software"><span><small>// next tab</small><strong>Software Engineering</strong></span><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    </div>
+  </nav>
+</section>
+
+<section class="page" id="software" role="tabpanel" aria-labelledby="tab-software" tabindex="-1">
+
+  <div class="sec sec--flush hero" id="software-top" data-title="Software Engineering" data-keys="overview intro">
+    <div class="wrap">
+      <span class="hero__file"><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg>software.cs</span>
+      <h1 class="h1">Software<br>Engineering</h1>
+      <p class="lead">Desktop tools, automation and machine-vision code for an engineering team. Mostly C# and Python, each one written to take a daily annoyance away from the people who build the machines.</p>
+      <div class="stats">
+        <div class="stat stat--blue"><span class="stat__n">28.5<small>k</small></span><span class="stat__l">lines of C# in Document Manager Pro</span></div>
+        <div class="stat"><span class="stat__n">47</span><span class="stat__l">rounds of review, logged in the source</span></div>
+        <div class="stat stat--green"><span class="stat__n">13<small>of</small>13</span><span class="stat__l">vision accuracy tests passing</span></div>
+        <div class="stat"><span class="stat__n">B.S.</span><span class="stat__l">Software Engineering, 2026</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= Document Manager Pro ================= -->
+  <section class="sec" id="software-dmp" data-title="Document Manager Pro" data-keys="dmp doc mngr pro dock tabs outlook teams sharepoint onenote nas wpf demo">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 01 · the flagship</span>
+        <h2 class="h2">Document Manager Pro</h2>
+        <p class="lead">Eight tabs docked to the lower right corner of the screen. Mail, chats, SharePoint, notes and the file server slide out beside the drawing you are working on, then get out of the way. Try it: this is the real layout, rebuilt for the browser.</p>
+      </header>
+
+      <div class="pane dmp" data-dmp>
+        <div class="pane__bar">
+          <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg>Document Manager Pro 0.17 · recreated for the web</span>
+          <span class="honest">sample data</span>
+          <button class="btn btn--sm" type="button" data-dmp-tour><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span data-dmp-tour-label>Take the tour</span></button>
+          <button class="btn btn--sm" type="button" data-dmp-menu-btn><span>Dock menu</span></button>
+          <button class="btn btn--sm" type="button" data-dmp-reset aria-label="Reset the demo"><svg class="ico" aria-hidden="true"><use href="#i-reset"/></svg></button>
+        </div>
+        <div class="dmp__screen" data-dmp-screen>
+          <p class="dmp__fallback">The interactive demo needs JavaScript. The sections below describe the same application in words.</p>
+        </div>
+        <p class="dmp__caption" data-dmp-caption aria-live="polite">Click a tab in the lower right corner to open its panel. Right-click a tab for the dock menu.</p>
+      </div>
+
+      <div class="grid grid--3 dmp-points">
+        <div class="card">
+          <h3 class="h3">Signed in before you ask</h3>
+          <p>It uses the work account already signed in to Windows, through the system account broker. No password box, and a prompt only for first-run consent or multi-factor.</p>
+        </div>
+        <div class="card">
+          <h3 class="h3">Counts you can trust at a glance</h3>
+          <p>A red bubble is unread, a yellow one is mail you have not answered yet. The counts refresh once a minute from Microsoft Graph, with paging and throttling handled.</p>
+        </div>
+        <div class="card">
+          <h3 class="h3">Updates without IT walking over</h3>
+          <p>A new build dropped in a shared folder shows up as an update card on every desk. Right-click, Update, and the installer does the rest.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= lineage ================= -->
+  <section class="sec" id="software-lineage" data-title="How it got here" data-keys="history versions hta vbscript power app rounds changelog evolution">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 02 · four generations, 47 rounds</span>
+        <h2 class="h2">How it got here</h2>
+        <p class="lead">Document Manager did not start as 28,500 lines of C#. It started as a script, and each generation taught me what the next one needed.</p>
+      </header>
+
+      <ol class="lineage">
+        <li class="lineage__step">
+          <span class="lineage__tag">gen 1</span>
+          <h3 class="h3">HTA and VBScript</h3>
+          <p>The first Document Manager: an HTML Application driven by VBScript, one window for getting to engineering documents.</p>
+          <span class="lineage__tech">.hta · .vbs</span>
+        </li>
+        <li class="lineage__step">
+          <span class="lineage__tag">gen 2</span>
+          <h3 class="h3">Lightweight</h3>
+          <p>The same idea, stripped down to the essentials.</p>
+          <span class="lineage__tech">.vbs</span>
+        </li>
+        <li class="lineage__step">
+          <span class="lineage__tag">gen 3</span>
+          <h3 class="h3">Power App</h3>
+          <p>Rebuilt on the Power Platform, so it lived inside Microsoft 365 with the documents.</p>
+          <span class="lineage__tech">Power Apps · SharePoint</span>
+        </li>
+        <li class="lineage__step">
+          <span class="lineage__tag">previews</span>
+          <h3 class="h3">Sidebar, v2 to v19</h3>
+          <p>Eighteen previews of a desktop sidebar: the layout experiments that settled what belongs on screen all day.</p>
+          <span class="lineage__tech">design iterations</span>
+        </li>
+        <li class="lineage__step lineage__step--now">
+          <span class="lineage__tag">gen 4</span>
+          <h3 class="h3">Pro</h3>
+          <p>A native Windows application. Version 0.16 was a bar with flyouts. Version 0.17 turned it into the docked tabs above, and added a gateway so the file server tab works from outside the building.</p>
+          <span class="lineage__tech">C# · .NET 8 · WPF · WebView2</span>
+        </li>
+      </ol>
+
+      <div class="split rounds">
+        <div class="prose">
+          <h3 class="h3">Every round is written into the code</h3>
+          <p>The tool is reviewed in rounds, and each decision is recorded as a comment at the line it changed. Reading the source tells you what changed and in which round.</p>
+        </div>
+        <div class="pane rounds__log">
+          <div class="pane__bar"><span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-branch"/></svg>comments from the dock source</span></div>
+          <ol class="rounds__list">
+            <li><span class="rounds__n">round 39</span><span class="tok-c">// no menu tab; right-click any tab for the menu</span></li>
+            <li><span class="rounds__n">round 39</span><span class="tok-c">// just the departments, browsed like folders</span></li>
+            <li><span class="rounds__n">round 41</span><span class="tok-c">// the health tracker moved to the NAS tab</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= architecture ================= -->
+  <section class="sec" id="software-architecture" data-title="Under the hood" data-keys="architecture codebase graph msal wam webview2 services converters lines files">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 03 · architecture</span>
+        <h2 class="h2">Under the hood</h2>
+        <p class="lead">Three layers: a thin shell that owns the screen edge, panels that each do one job, and services that talk to Microsoft 365, the file server and the converters. Pick a part of the codebase.</p>
+      </header>
+
+      <div class="split split--wide-left arch">
+        <div class="pane codemap" data-codemap>
+          <div class="pane__bar">
+            <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-files"/></svg>the bar application · 28,231 lines in 102 C# files</span>
+          </div>
+          <div class="codemap__bars" data-codemap-bars role="group" aria-label="Lines of code by part of the application">
+            <button type="button" class="codemap__row" data-part="flyouts" aria-pressed="true"><span class="codemap__name">Flyout panels</span><span class="codemap__bar"><i style="--v:100%"></i></span><span class="codemap__n">12,388</span></button>
+            <button type="button" class="codemap__row" data-part="shell" aria-pressed="false"><span class="codemap__name">Shell and theme</span><span class="codemap__bar"><i style="--v:26.8%"></i></span><span class="codemap__n">3,324</span></button>
+            <button type="button" class="codemap__row" data-part="dock" aria-pressed="false"><span class="codemap__name">Dock tabs</span><span class="codemap__bar"><i style="--v:25.3%"></i></span><span class="codemap__n">3,140</span></button>
+            <button type="button" class="codemap__row" data-part="m365" aria-pressed="false"><span class="codemap__name">Microsoft 365 services</span><span class="codemap__bar"><i style="--v:19.8%"></i></span><span class="codemap__n">2,458</span></button>
+            <button type="button" class="codemap__row" data-part="convert" aria-pressed="false"><span class="codemap__name">Converters</span><span class="codemap__bar"><i style="--v:18.3%"></i></span><span class="codemap__n">2,263</span></button>
+            <button type="button" class="codemap__row" data-part="overlay" aria-pressed="false"><span class="codemap__name">Overlay windows</span><span class="codemap__bar"><i style="--v:16.7%"></i></span><span class="codemap__n">2,067</span></button>
+            <button type="button" class="codemap__row" data-part="tray" aria-pressed="false"><span class="codemap__name">Tray and corner tabs</span><span class="codemap__bar"><i style="--v:9.8%"></i></span><span class="codemap__n">1,213</span></button>
+            <button type="button" class="codemap__row" data-part="platform" aria-pressed="false"><span class="codemap__name">Platform</span><span class="codemap__bar"><i style="--v:6.3%"></i></span><span class="codemap__n">777</span></button>
+            <button type="button" class="codemap__row" data-part="entry" aria-pressed="false"><span class="codemap__name">Entry and test window</span><span class="codemap__bar"><i style="--v:4.9%"></i></span><span class="codemap__n">601</span></button>
+          </div>
+          <p class="cap codemap__cap">Counted from the 0.17.13 source. Longest file: the SharePoint panel, 1,365 lines.</p>
+        </div>
+
+        <div class="codemap__detail" data-codemap-detail aria-live="polite">
+          <span class="kicker" data-codemap-kicker>// 36 files · 12,388 lines</span>
+          <h3 class="h3" data-codemap-title>Flyout panels</h3>
+          <p data-codemap-text>One class per panel: Outlook, Teams, SharePoint, OneNote, folders, search, the converter, a graphing calculator, a notepad, a terminal and the health view. Each builds its own interface and asks a service for data, so a panel can be rewritten without touching its neighbours.</p>
+          <ul class="chips" data-codemap-chips>
+            <li class="chip">SharePoint panel · 1,365</li><li class="chip">OneNote panel · 1,191</li><li class="chip">Outlook panel · 818</li><li class="chip">Teams panel · 714</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="grid grid--3 arch-notes">
+        <div class="card"><h3 class="h3">Graph, not screen scraping</h3><p>Mail, chats, calendar, SharePoint lists and OneNote pages come through Microsoft Graph under the user's own sign-in. The app can only see what that person can already see.</p></div>
+        <div class="card"><h3 class="h3">Web panels where they fit</h3><p>Some tabs host the real web app in an embedded WebView2 browser, pinned to the screen edge, so nothing has to be reimplemented just to be close at hand.</p></div>
+        <div class="card"><h3 class="h3">A converter in the box</h3><p>Images, PDFs, Office documents, vector files and DWG or DXF drawings convert from a panel, without opening the application that made them.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= vision ================= -->
+  <section class="sec" id="software-vision" data-title="Vision layer prototype" data-keys="machine vision subpixel edge matching prototype">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 04 · machine vision</span>
+        <h2 class="h2">A vision layer that speaks the same interface</h2>
+        <p class="lead">The dispensing software does its camera work through a commercial machine-vision library. This prototype implements the same interface, about 130 members of it, so the application can try a different engine without being rewritten.</p>
+      </header>
+
+      <div class="split split--even vision">
+        <div class="pane edge" data-edge>
+          <div class="pane__bar">
+            <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg>finding an edge between pixels</span>
+            <span class="honest">illustration of the idea</span>
+          </div>
+          <div class="edge__stage">
+            <canvas class="edge__canvas" data-edge-canvas width="960" height="530" role="img" aria-label="A row of grey pixels crossing from dark to light, with a plot of their brightness. A blue line marks where the edge really is and a green line marks where the estimator puts it."></canvas>
+          </div>
+          <div class="edge__controls">
+            <label class="edge__ctl"><span>edge position</span><input id="edge-pos" class="range" type="range" min="700" max="1700" step="1" value="1137" data-edge-pos aria-label="True edge position in hundredths of a pixel"></label>
+            <label class="edge__ctl"><span>sensor noise</span><input id="edge-noise" class="range" type="range" min="0" max="40" step="1" value="3" data-edge-noise aria-label="Sensor noise"></label>
+          </div>
+          <dl class="edge__readout" data-edge-readout aria-live="polite">
+            <div><dt>true edge</dt><dd data-edge-true>11.37 px</dd></div>
+            <div><dt>estimate</dt><dd data-edge-est>11.37 px</dd></div>
+            <div><dt>error</dt><dd data-edge-err>0.00 px</dd></div>
+          </dl>
+        </div>
+
+        <div class="vision__notes">
+          <div class="stats vision__stats">
+            <div class="stat stat--blue"><span class="stat__n">≈ 130</span><span class="stat__l">interface members implemented</span></div>
+            <div class="stat stat--green"><span class="stat__n">13<small>of</small>13</span><span class="stat__l">accuracy tests passing</span></div>
+            <div class="stat"><span class="stat__n">0.02<small>px</small></span><span class="stat__l">edge location in those tests</span></div>
+          </div>
+          <div class="prose">
+            <p>A camera pixel is a bucket, not a point. An edge that falls partway across a pixel leaves it partly lit, and that grey level says where the edge is. Drag the slider: the edge moves by hundredths of a pixel and the estimate follows it.</p>
+            <p>That is how a machine places a dot of adhesive more accurately than its camera can see.</p>
+          </div>
+          <p class="note"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg><span><strong>Open risk: speed.</strong> Accuracy is proven on the test set. Template matching still has to be shown fast enough on the production line before this is called a replacement.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= more tools ================= -->
+  <section class="sec" id="software-tools" data-title="More tools" data-keys="x-mirror python pipeline emc test app dita manuals proposals automation">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 05 · the rest of the bench</span>
+        <h2 class="h2">More tools</h2>
+      </header>
+      <div class="grid grid--3 tools">
+        <div class="card tool">
+          <span class="tool__lang">sync service</span>
+          <h3 class="h3">X-Mirror</h3>
+          <p>Mirrors the engineering file server into SharePoint overnight. Anything over 5 GB waits for a person to approve it, and the dock tab shows when the mirror is paused or needs you.</p>
+        </div>
+        <a class="card tool tool--link" href="#electrical-pipeline">
+          <span class="tool__lang">Python</span>
+          <h3 class="h3">Schematic generator</h3>
+          <p>Reads twelve design files and the bill of materials, then draws a 24-sheet AutoCAD Electrical set. A redraw is a rerun.</p>
+          <span class="tool__go">electrical.sch <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+        </a>
+        <a class="card tool tool--link" href="#electrical-emc">
+          <span class="tool__lang">SDR tooling</span>
+          <h3 class="h3">EMC Test App</h3>
+          <p>Drives the radio sweep from 30 MHz to 6 GHz, labels each scan with its position and scenario, and keeps them comparable.</p>
+          <span class="tool__go">electrical.sch <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></span>
+        </a>
+        <div class="card tool">
+          <span class="tool__lang">XML · DITA</span>
+          <h3 class="h3">Manuals as structured source</h3>
+          <p>The UltraMAX manuals are written as DITA topics, where a procedure is authored once and reused wherever it applies. The same discipline goes into the machine's technical file for CE readiness.</p>
+        </div>
+        <div class="card tool">
+          <span class="tool__lang">C# · WPF</span>
+          <h3 class="h3">Tools inside the bar</h3>
+          <p>A graphing calculator, a two-pane file organizer, drive mapping, a health check for updates, antivirus and disk space, and instant file search.</p>
+        </div>
+        <div class="card tool">
+          <span class="tool__lang">writing</span>
+          <h3 class="h3">Engineering proposals</h3>
+          <p>Software only matters if someone funds it. Two proposals written for the engineering team: a Virtual Test Platform and an Engineering Archive.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= stack ================= -->
+  <section class="sec" id="software-stack" data-title="Languages and stack" data-keys="languages csharp python dotnet graph sql stack skills">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 06 · stack</span>
+        <h2 class="h2">What I write it in</h2>
+      </header>
+      <dl class="stack">
+        <div class="stack__row"><dt>desktop</dt><dd><ul class="chips"><li class="chip chip--blue">C#</li><li class="chip chip--blue">.NET 8</li><li class="chip">WPF</li><li class="chip">WebView2</li><li class="chip">Inno Setup installer</li></ul></dd></div>
+        <div class="stack__row"><dt>Microsoft 365</dt><dd><ul class="chips"><li class="chip chip--blue">Microsoft Graph</li><li class="chip">MSAL with the Windows account broker</li><li class="chip">Entra ID</li><li class="chip">SharePoint</li><li class="chip">Power Apps</li></ul></dd></div>
+        <div class="stack__row"><dt>automation</dt><dd><ul class="chips"><li class="chip chip--green">Python</li><li class="chip">DXF and DWG generation</li><li class="chip">software-defined radio</li><li class="chip">VBScript and HTA</li></ul></dd></div>
+        <div class="stack__row"><dt>data and docs</dt><dd><ul class="chips"><li class="chip chip--green">SQL</li><li class="chip">XML</li><li class="chip">DITA</li></ul></dd></div>
+        <div class="stack__row"><dt>also</dt><dd><ul class="chips"><li class="chip">C</li><li class="chip">Java</li><li class="chip">PHP</li></ul></dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <nav class="next-tab" aria-label="Next tab">
+    <div class="wrap">
+      <a href="#mechanical"><span><small>// next tab</small><strong>Mechanical Engineering</strong></span><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    </div>
+  </nav>
+</section>
+
+<section class="page" id="mechanical" role="tabpanel" aria-labelledby="tab-mechanical" tabindex="-1">
+
+  <div class="sec sec--flush hero" id="mechanical-top" data-title="Mechanical Engineering" data-keys="overview intro 3d models">
+    <div class="wrap">
+      <span class="hero__file"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg>mechanical.step</span>
+      <h1 class="h1">Mechanical<br>Engineering</h1>
+      <p class="lead">A part is easier to judge when you can turn it over. These three are live models, not pictures: drag one to orbit it, then read the build notes beside it. Each was worked out in conversation with Claude and specified by me.</p>
+      <div class="stats">
+        <div class="stat stat--blue"><span class="stat__n">3</span><span class="stat__l">live 3D models on this page</span></div>
+        <div class="stat"><span class="stat__n">61×48×19<small>mm</small></span><span class="stat__l">HDMI clip envelope</span></div>
+        <div class="stat stat--green"><span class="stat__n">0.02<small>mm</small></span><span class="stat__l">scanner accuracy target, best case</span></div>
+        <div class="stat"><span class="stat__n">60</span><span class="stat__l">railroad ties in one frame</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= HDMI clip ================= -->
+  <section class="sec" id="mechanical-clip" data-title="Reinforced HDMI clip" data-keys="3d print pla-cf collar keel plug pad mesh">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 01 · printed part</span>
+        <h2 class="h2">Reinforced HDMI clip</h2>
+        <p class="lead">A printed retention clip for an HDMI plug, revised so the posts stop being the weak point. Three changes, colour coded on the model.</p>
+      </header>
+
+      <div class="model">
+        <div class="viewer" data-viewer="clip">
+          <div class="viewer__stage">
+            <img class="viewer__poster" src="assets/img/poster-clip.jpg" alt="Render of the reinforced HDMI clip: a grey U-shaped body with blue plug pads, teal collars at the post bases and green keels." width="1280" height="800">
+            <canvas class="viewer__canvas" tabindex="0" aria-label="3D model of the reinforced HDMI clip. Drag to rotate, arrow keys also rotate, plus and minus zoom."></canvas>
+            <div class="viewer__zoom">
+              <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+              <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+            </div>
+            <span class="viewer__hint">drag to orbit</span>
+          </div>
+          <div class="viewer__bar">
+            <div class="seg" role="group" aria-label="Camera view">
+              <button type="button" data-view="iso" aria-pressed="true">Iso</button>
+              <button type="button" data-view="front" aria-pressed="false">Front</button>
+              <button type="button" data-view="top" aria-pressed="false">Top</button>
+              <button type="button" data-view="under" aria-pressed="false">Underside</button>
+            </div>
+            <span class="viewer__meta">real mesh · 7,836 triangles</span>
+          </div>
+        </div>
+
+        <div class="model__notes">
+          <ul class="changes" data-clip-features>
+            <li>
+              <button type="button" class="change" data-feature="2" aria-pressed="false">
+                <span class="change__sw" style="--c:#4ec9b0"></span>
+                <span class="change__t">Collars at every post base</span>
+                <span class="change__d">A 3 mm flare, 6 mm tall, where each post meets the body. That corner is where a cantilevered post bends hardest, so it gets the material.</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="change" data-feature="1" aria-pressed="false">
+                <span class="change__sw" style="--c:#3794ff"></span>
+                <span class="change__t">Plug pads raised from 0.8 to 2.5 mm</span>
+                <span class="change__d">Taller pads so the clip bears on the plug instead of floating beside it.</span>
+              </button>
+            </li>
+            <li>
+              <button type="button" class="change" data-feature="3" aria-pressed="false">
+                <span class="change__sw" style="--c:#a3e27f"></span>
+                <span class="change__t">Flat keels under each post</span>
+                <span class="change__d">Each post is filled straight down to the print bed, so the part prints on its side with no supports to clean off.</span>
+              </button>
+            </li>
+          </ul>
+          <dl class="kv">
+            <dt>envelope</dt><dd>61 × 48 × 19 mm</dd>
+            <dt>orientation</dt><dd>printed on its side</dd>
+            <dt>supports</dt><dd>none</dd>
+            <dt>material</dt><dd>PLA-CF</dd>
+          </dl>
+          <p class="cap">Select a change to isolate it on the model. Select it again to show everything.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= scanner ================= -->
+  <section class="sec" id="mechanical-scanner" data-title="Four-camera inspection scanner" data-keys="metrology raspberry pi laser cameras exploded view qc">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 02 · concept and build sheet</span>
+        <h2 class="h2">Four-camera part inspection scanner</h2>
+        <p class="lead">A scanner for checking machined parts against their drawings, on the bench or in the hand. Four global-shutter cameras sit on a 120&nbsp;mm square around a blue cross-laser, with a probe pen for the features a camera cannot see.</p>
+      </header>
+
+      <div class="model model--wide">
+        <div class="viewer" data-viewer="scanner">
+          <div class="viewer__stage">
+            <img class="viewer__poster" src="assets/img/poster-scanner.jpg" alt="Exploded render of the inspection scanner: laser, filters and LED rings, four cameras, carbon plate, enclosure with grip, computer boards, battery, touchscreen and probe pen in a line." width="1280" height="800">
+            <canvas class="viewer__canvas" tabindex="0" aria-label="Exploded 3D model of the inspection scanner. Drag to rotate, arrow keys also rotate, plus and minus zoom."></canvas>
+            <div class="viewer__zoom">
+              <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+              <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+            </div>
+            <span class="viewer__tag" data-scanner-tag hidden></span>
+            <span class="viewer__hint">drag to orbit · tap a part</span>
+          </div>
+          <div class="viewer__bar">
+            <label class="viewer__slider">
+              <span>explode</span>
+              <input id="scanner-explode" class="range" type="range" min="0" max="100" value="72" data-explode aria-label="Explode the assembly">
+              <output data-explode-out>72%</output>
+            </label>
+            <button class="btn btn--sm" type="button" data-explode-play><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span>Assemble</span></button>
+          </div>
+        </div>
+
+        <div class="model__notes">
+          <ol class="parts" data-scanner-parts></ol>
+        </div>
+      </div>
+
+      <div class="stats scanner-stats">
+        <div class="stat stat--green"><span class="stat__n">0.02–0.05<small>mm</small></span><span class="stat__l">target accuracy</span></div>
+        <div class="stat stat--blue"><span class="stat__n">&lt; 5<small>min</small></span><span class="stat__l">target time per part</span></div>
+        <div class="stat"><span class="stat__n">4</span><span class="stat__l">cameras on a 120 mm square</span></div>
+        <div class="stat"><span class="stat__n">2</span><span class="stat__l">modes: bench and handheld</span></div>
+        <div class="stat"><span class="stat__n">≈ 4<small>wk</small></span><span class="stat__l">planned build</span></div>
+      </div>
+      <p class="note"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg><span>This is a design concept with a parts list and build plan. The accuracy and timing figures are design targets, not measurements from a finished unit.</span></p>
+    </div>
+  </section>
+
+  <!-- ================= tie house ================= -->
+  <section class="sec" id="mechanical-frame" data-title="Railroad tie house frame" data-keys="delta house timber frame solar structure concept">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 03 · structure concept</span>
+        <h2 class="h2">A house frame from 60 railroad ties</h2>
+        <p class="lead">Delta House is a 36′ × 16′ shed-roof frame built entirely from railroad ties. Posts are two ties spliced end to end and set 4′3″ into concrete. The roof slopes down to the south, the sun side in Colorado, and is made of solar panels.</p>
+      </header>
+
+      <div class="model">
+        <div class="viewer" data-viewer="frame">
+          <div class="viewer__stage">
+            <img class="viewer__poster" src="assets/img/poster-frame.jpg" alt="Render of the railroad tie frame: fifteen posts on a five by three grid, headers along the length, sloped roof beams and knee braces, under a roof of solar panels." width="1280" height="800">
+            <canvas class="viewer__canvas" tabindex="0" aria-label="3D model of the railroad tie house frame. Drag to rotate, arrow keys also rotate, plus and minus zoom."></canvas>
+            <div class="viewer__zoom">
+              <button type="button" data-zoom="in" aria-label="Zoom in">+</button>
+              <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
+            </div>
+            <span class="viewer__hint">drag to orbit</span>
+          </div>
+          <div class="viewer__bar">
+            <div class="seg" role="group" aria-label="Camera view">
+              <button type="button" data-view="iso" aria-pressed="true">3D</button>
+              <button type="button" data-view="south" aria-pressed="false">South</button>
+              <button type="button" data-view="end" aria-pressed="false">End wall</button>
+              <button type="button" data-view="plan" aria-pressed="false">Plan</button>
+            </div>
+            <label class="viewer__check"><input id="frame-roof" type="checkbox" data-frame-layer="roof" checked><span>Solar roof</span></label>
+            <label class="viewer__check"><input id="frame-ground" type="checkbox" data-frame-layer="ground" checked><span>Ground</span></label>
+          </div>
+        </div>
+
+        <div class="model__notes">
+          <p class="kicker">// where the 60 ties go</p>
+          <ul class="ties" data-frame-groups>
+            <li><label class="tie-row"><input id="frame-posts" type="checkbox" data-frame-group="posts" checked><span class="tie-row__sw" style="--c:#8f99a5"></span><span class="tie-row__t">Posts<small>15 on a 5 × 3 grid, two ties each</small></span><b>30</b></label></li>
+            <li><label class="tie-row"><input id="frame-headers" type="checkbox" data-frame-group="headers" checked><span class="tie-row__sw" style="--c:#3794ff"></span><span class="tie-row__t">Headers<small>three lines along the 36′ length</small></span><b>12</b></label></li>
+            <li><label class="tie-row"><input id="frame-beams" type="checkbox" data-frame-group="beams" checked><span class="tie-row__sw" style="--c:#4ec9b0"></span><span class="tie-row__t">Sloped roof beams<small>five lines, two spans each</small></span><b>10</b></label></li>
+            <li><label class="tie-row"><input id="frame-braces" type="checkbox" data-frame-group="braces" checked><span class="tie-row__sw" style="--c:#a3e27f"></span><span class="tie-row__t">Knee braces<small>14 half-ties</small></span><b>7</b></label></li>
+            <li><div class="tie-row tie-row--plain"><span class="tie-row__sw" style="--c:transparent"></span><span class="tie-row__t">Spare</span><b>1</b></div></li>
+          </ul>
+          <div class="ties__total"><span>ties shown</span><output data-frame-count>59</output><span>of 60</span></div>
+          <dl class="kv">
+            <dt>footprint</dt><dd>36′ × 16′</dd>
+            <dt>post grid</dt><dd>8′10″ along the length, 7′8″ across</dd>
+            <dt>tie</dt><dd>7″ × 9″ × 8′6″</dd>
+            <dt>north wall</dt><dd>12′9″, two full ties</dd>
+            <dt>roof</dt><dd>36 used panels, about 8.3 kW</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= shop ================= -->
+  <section class="sec" id="mechanical-shop" data-title="Shop background" data-keys="machining welding fabrication additive manufacturing">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 04 · hands on the tools</span>
+        <h2 class="h2">Behind the models: shop time</h2>
+      </header>
+      <div class="grid grid--3">
+        <div class="card">
+          <h3 class="h3">Machining and fabrication</h3>
+          <p>CNC and manual machining, mechanical assembly and blueprint reading, with MIG, TIG and oxy-acetylene welding for the parts that do not come off a mill.</p>
+        </div>
+        <div class="card">
+          <h3 class="h3">Additive manufacturing in production</h3>
+          <p>Brought 3D printing into GPD Global's production flow. Lead times dropped 30% and part costs 20%.</p>
+          <div class="chips card__chips"><span class="diff"><b>−30%</b> lead time</span><span class="diff"><b>−20%</b> part cost</span></div>
+        </div>
+        <div class="card">
+          <h3 class="h3">The degree behind it</h3>
+          <p>A.A.S. in Mechanical Engineering from Colorado Mesa University, alongside associate degrees in mathematics and physics.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <nav class="next-tab" aria-label="Next tab">
+    <div class="wrap">
+      <a href="#prototypes"><span><small>// next tab</small><strong>Prototypes</strong></span><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    </div>
+  </nav>
+</section>
+
+<section class="page" id="prototypes" role="tabpanel" aria-labelledby="tab-prototypes" tabindex="-1">
+
+  <div class="sec sec--flush hero" id="prototypes-top" data-title="Prototypes" data-keys="overview intro inventions lab">
+    <div class="wrap">
+      <span class="hero__file"><svg class="ico" aria-hidden="true"><use href="#i-flask"/></svg>prototypes.lab</span>
+      <h1 class="h1">Prototypes</h1>
+      <p class="lead">The things I build because I want to know whether they work. A phone that wraps a wrist, a printer that prints the circuit along with the part, and a phone case you charge by fidgeting with it.</p>
+      <p class="note proto-note"><svg class="ico" aria-hidden="true"><use href="#i-info"/></svg><span>The drawings on this tab are interactive illustrations of how each idea works. They are not CAD of the builds, and the numbers in them come from textbook formulas, not from bench measurements.</span></p>
+    </div>
+  </div>
+
+  <!-- ================= wrist phone ================= -->
+  <section class="sec" id="prototypes-wristphone" data-title="Snap-bracelet phone" data-keys="razr 40 foldable wrist wearable phone bracelet bistable flexible display">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 01 · built from a Motorola Razr 40</span>
+        <h2 class="h2">The snap-bracelet phone</h2>
+        <p class="lead">A folding phone already owns the hard part: a display that survives being bent. This build asks what happens if it stops folding in half and wraps around your wrist instead, the way a snap bracelet does.</p>
+      </header>
+
+      <div class="split split--even proto">
+        <div class="pane proto__fig" data-wrist>
+          <div class="pane__bar">
+            <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-eye"/></svg>side view</span>
+            <span class="honest">concept illustration</span>
+          </div>
+          <div class="proto__stage">
+            <svg class="proto__svg" viewBox="0 40 520 252" role="img" aria-label="Side view of a slim phone that bends from a flat slab into a band wrapped around a wrist." data-wrist-svg>
+              <g class="wr-wrist" data-wrist-arm><ellipse cx="260" cy="191" rx="66" ry="62"/><text x="260" y="195">wrist</text></g>
+              <path class="wr-body" data-wrist-body d=""/>
+              <path class="wr-seg" data-wrist-seg d=""/>
+              <path class="wr-screen" data-wrist-screen d=""/>
+              <g class="wr-dim" data-wrist-dim>
+                <path d="M38 76V88M482 76V88M38 82H482"/>
+                <text x="260" y="68">about 171 mm unfolded</text>
+              </g>
+            </svg>
+            <ul class="proto__legend" aria-hidden="true">
+              <li><i class="lg lg--screen"></i>display, facing out</li>
+              <li><i class="lg lg--joint"></i>joints between rigid segments</li>
+            </ul>
+          </div>
+          <div class="proto__controls">
+            <label class="proto__ctl"><span>flat</span><input id="wrist-wrap" class="range" type="range" min="0" max="100" step="1" value="0" data-wrist-range aria-label="How far the phone is wrapped, from flat to closed around the wrist"><span>wrapped</span></label>
+            <button class="btn btn--sm" type="button" data-wrist-snap><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span data-wrist-snap-label>Snap it on</span></button>
+          </div>
+        </div>
+
+        <div class="proto__notes">
+          <dl class="kv">
+            <dt>donor phone</dt><dd>Motorola Razr 40</dd>
+            <dt>display</dt><dd>6.9 inch flexible OLED</dd>
+            <dt>unfolded length</dt><dd>about 171 mm</dd>
+            <dt>an adult wrist</dt><dd>roughly 150 to 180 mm around</dd>
+          </dl>
+          <p class="proto__why">The numbers are what made it worth trying: unfolded, the phone is about as long as a wrist is round.</p>
+          <h3 class="h3">What the build has to solve</h3>
+          <ul class="bullets">
+            <li><strong>One bend becomes many.</strong> A clamshell hinge folds along a single line. A wrist bends the whole length, gently.</li>
+            <li><strong>Rigid parts.</strong> A battery and circuit boards do not bend, so they have to live in short segments between the curves.</li>
+            <li><strong>The snap.</strong> A snap bracelet is a spring with two resting shapes, flat and coiled. The band has to hold flat as a phone, then let go.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= printer ================= -->
+  <section class="sec" id="prototypes-printer" data-title="Component-printing 3D printer" data-keys="3d printer printed electronics capacitor circuit multi material conductive dielectric">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 02 · printed electronics</span>
+        <h2 class="h2">A 3D printer that prints the circuit too</h2>
+        <p class="lead">Most printed parts get their electronics bolted on afterwards. This printer lays down conductor and insulator along with the structure, so traces and components such as capacitors are built into the part, layer by layer.</p>
+      </header>
+
+      <div class="split split--even proto">
+        <div class="pane proto__fig" data-printer>
+          <div class="pane__bar">
+            <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-layers"/></svg>cross-section of a printed capacitor</span>
+            <span class="honest">concept illustration</span>
+          </div>
+          <div class="proto__stage">
+            <svg class="proto__svg" viewBox="0 24 520 288" role="img" aria-label="Cross-section of a printed block. Conductive plates alternate with insulating layers inside it, and each set of plates joins a pad on top." data-printer-svg>
+              <path class="pr-bed" d="M46 292H494"/>
+              <g data-printer-layers></g>
+              <g class="pr-head" data-printer-head><path d="M-14 -34H14V-14L4 0H-4L-14 -14Z"/><path class="pr-head__tip" d="M-4 0H4L0 7Z"/></g>
+            </svg>
+            <ul class="proto__legend" aria-hidden="true">
+              <li><i class="lg lg--s"></i>structure</li>
+              <li><i class="lg lg--c"></i>conductor</li>
+              <li><i class="lg lg--d"></i>dielectric</li>
+            </ul>
+          </div>
+          <div class="proto__controls">
+            <label class="proto__ctl"><span>first layer</span><input id="printer-layers" class="range" type="range" min="0" max="11" step="1" value="11" data-printer-range aria-label="Layers printed"><span>finished</span></label>
+            <button class="btn btn--sm" type="button" data-printer-play><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span data-printer-play-label>Print it</span></button>
+          </div>
+        </div>
+
+        <div class="proto__notes">
+          <div class="pane capcalc" data-capcalc>
+            <div class="pane__bar"><span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-symbol"/></svg>how much capacitor can you print?</span></div>
+            <div class="pane__body">
+              <label class="capcalc__row"><span>plate size</span><input id="cap-size" class="range" type="range" min="5" max="40" step="1" value="20" data-cap-a aria-label="Plate size in millimetres"><output data-cap-a-out>20 × 20 mm</output></label>
+              <label class="capcalc__row"><span>dielectric layer</span><input id="cap-gap" class="range" type="range" min="5" max="40" step="1" value="10" data-cap-d aria-label="Dielectric layer thickness in hundredths of a millimetre"><output data-cap-d-out>0.10 mm</output></label>
+              <label class="capcalc__row"><span>plates</span><input id="cap-plates" class="range" type="range" min="2" max="6" step="1" value="4" data-cap-n aria-label="Number of plates"><output data-cap-n-out>4</output></label>
+              <div class="capcalc__row"><span>dielectric</span>
+                <div class="seg" role="group" aria-label="Dielectric material">
+                  <button type="button" data-cap-er="3" aria-pressed="true">Polymer</button><button type="button" data-cap-er="10" aria-pressed="false">Ceramic-filled</button>
+                </div>
+                <output data-cap-er-out>εr ≈ 3</output>
+              </div>
+              <div class="capcalc__out" aria-live="polite">
+                <span class="capcalc__c" data-cap-out>319 pF</span>
+                <span class="capcalc__f"><span class="tok-v">C</span> = ε<sub>0</sub> · ε<sub>r</sub> · <span class="tok-v">A</span> · (<span class="tok-v">n</span> − 1) / <span class="tok-v">d</span></span>
+              </div>
+            </div>
+          </div>
+          <p class="proto__why">The ideal parallel-plate formula puts a printed capacitor between a few picofarads and roughly ten nanofarads. That is too small to store energy, and plenty for sensing touch, filtering a signal or setting a timer.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= generator case ================= -->
+  <section class="sec" id="prototypes-charger" data-title="Fidget generator phone case" data-keys="phone case charger generator gears fidget spinner energy harvesting step up">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 03 · power from idle hands</span>
+        <h2 class="h2">A phone case you charge by fidgeting</h2>
+        <p class="lead">A thumb wheel on the back of the case, the kind you would spin without thinking. Gears step that slow turn up to the speed a small generator needs, in a mechanism thin enough to stay in a pocket.</p>
+      </header>
+
+      <div class="split split--even proto">
+        <div class="pane proto__fig" data-gen>
+          <div class="pane__bar">
+            <span class="pane__title"><svg class="ico" aria-hidden="true"><use href="#i-gear"/></svg>gear train, back of the case</span>
+            <span class="honest">concept illustration</span>
+          </div>
+          <div class="proto__stage">
+            <svg class="proto__svg gen__svg" viewBox="0 0 520 330" role="img" aria-label="A large thumb wheel meshing with small pinions that turn a generator many times faster." data-gen-svg>
+              <rect class="gn-case" x="26" y="18" width="468" height="294" rx="30"/>
+              <g class="gn-cam"><rect x="394" y="40" width="74" height="74" rx="18"/><circle cx="416" cy="62" r="11"/><circle cx="446" cy="62" r="11"/><circle cx="416" cy="92" r="11"/></g>
+              <g data-gen-gears transform="translate(150 185) scale(1.3) translate(-150 -170)"></g>
+              <g class="gn-hint" data-gen-hint><path d="M58 108A120 120 0 0 1 242 108"/><path d="M242 108l-2.3 -10.8M242 108l-10.2 -4.1"/><text x="150" y="50">drag the wheel</text></g>
+            </svg>
+          </div>
+          <div class="proto__controls proto__controls--wrap">
+            <div class="seg" role="group" aria-label="Gear stages">
+              <button type="button" data-gen-stages="1" aria-pressed="false">1 stage</button><button type="button" data-gen-stages="2" aria-pressed="true">2 stages</button><button type="button" data-gen-stages="3" aria-pressed="false">3 stages</button>
+            </div>
+            <button class="btn btn--sm" type="button" data-gen-flick><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span>Flick the wheel</span></button>
+          </div>
+          <dl class="gen__readout" aria-live="off">
+            <div><dt>thumb wheel</dt><dd data-gen-in>0 rpm</dd></div>
+            <div><dt>step-up</dt><dd data-gen-ratio>15 ×</dd></div>
+            <div><dt>generator</dt><dd data-gen-out>0 rpm</dd></div>
+          </dl>
+          <div class="gen__meter" aria-hidden="true"><span>relative output</span><i data-gen-bar></i></div>
+        </div>
+
+        <div class="proto__notes">
+          <h3 class="h3">Why the gears matter</h3>
+          <div class="prose">
+            <p>A thumb turns a wheel a couple of times a second. A small generator makes a useful voltage only when it spins far faster than that, because its voltage rises with speed. The gear train is the translator between the two.</p>
+            <p>Nothing is free: every factor of speed gained is the same factor of extra resistance under the thumb, and each mesh gives a little away to friction. Add a stage in the drawing and watch the trade.</p>
+          </div>
+          <dl class="kv">
+            <dt>input</dt><dd>fidget wheel on the back of the case</dd>
+            <dt>transmission</dt><dd>flat spur gears, stepping speed up</dd>
+            <dt>output</dt><dd>generator feeding the phone's charge input</dd>
+            <dt>constraint</dt><dd>thin enough to be a phone case</dd>
+          </dl>
+          <p class="cap">Tooth counts in the drawing are for illustration: a 40-tooth wheel, 8-tooth pinions and 24-tooth intermediate gears.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= earlier inventions ================= -->
+  <section class="sec" id="prototypes-more" data-title="Earlier inventions" data-keys="patent pending mouse laptop tangram museum award slide gate pendulum">
+    <div class="wrap">
+      <header class="sec-head">
+        <span class="kicker">// 04 · before these</span>
+        <h2 class="h2">Earlier inventions</h2>
+      </header>
+      <div class="grid grid--3 inventions">
+        <article class="card invention">
+          <span class="chip chip--blue">patent pending</span>
+          <h3 class="h3">A laptop the size of a mouse</h3>
+          <p>An i5 processor integrated into a 3D printed mouse housing, with IR sensors, Qi wireless charging and a custom quick-access display.</p>
+        </article>
+        <article class="card invention">
+          <span class="chip chip--green">engineering award · museum exhibit</span>
+          <h3 class="h3">Interactive tangram learning aid</h3>
+          <p>An electronic touch screen with custom programming in a 3D printed housing, exhibited at the John McConnell Math &amp; Science Center in Grand Junction.</p>
+        </article>
+        <article class="card invention">
+          <span class="chip">no electricity</span>
+          <h3 class="h3">Slide gate that runs on water and a pendulum</h3>
+          <p>A purely mechanical vehicle gate on a slide rail: pendulum movement and a water ballast do the work, with custom-machined guides and a keyed bolt.</p>
+        </article>
+      </div>
+
+      <a class="proto-cta" href="#home-contact">
+        <span><small>// have something that needs building?</small><strong>Get in touch</strong></span>
+        <svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <nav class="next-tab" aria-label="Back to the start">
+    <div class="wrap">
+      <a href="#home"><span><small>// back to the start</small><strong>Résumé</strong></span><svg class="ico" aria-hidden="true"><use href="#i-arrow-r"/></svg></a>
+    </div>
+  </nav>
+</section>
+
+    </main>
+
+    <aside class="outline" aria-label="Outline of this page">
+      <div class="outline__head"><span>Outline</span></div>
+      <div class="outline__file"><svg class="ico" aria-hidden="true"><use href="#i-files"/></svg><span data-outline-file>resume.md</span></div>
+      <nav class="outline__list" data-outline aria-label="Sections on this page"></nav>
+      <div class="outline__card">
+        <strong>Kyle Wharton</strong>
+        <p>Engineering consultant<br>Grand Junction, Colorado</p>
+        <button class="btn btn--sm" type="button" data-copy="kyledwha@gmail.com" data-copy-label="Email address">
+          <svg class="ico" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy email</span>
+        </button>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<footer class="statusbar">
+  <div class="statusbar__side">
+    <a class="sb sb--remote" href="#home-contact" title="Based in Grand Junction, Colorado">
+      <svg class="ico" aria-hidden="true"><use href="#i-pin"/></svg><span>Grand Junction, CO</span>
+    </a>
+    <span class="sb sb--branch" aria-hidden="true"><svg class="ico"><use href="#i-branch"/></svg><span>main</span></span>
+    <span class="sb sb--sec" aria-live="off"><svg class="ico" aria-hidden="true"><use href="#i-symbol"/></svg><span data-status-sec>Top</span></span>
+  </div>
+  <div class="statusbar__side">
+    <span class="sb sb--time" title="Local time in Grand Junction, Colorado"><span data-status-time></span></span>
+    <span class="sb sb--scroll" title="How far down this page you are"><span class="sb__meter" aria-hidden="true"><i data-status-meter></i></span><span data-status-pct>0%</span></span>
+    <button class="sb sb--keys" type="button" data-action="palette" aria-label="Open the command palette"><kbd data-kbd-mod>Ctrl K</kbd><span>Commands</span></button>
+  </div>
+</footer>
+
+<div class="palette" data-palette hidden>
+  <div class="palette__scrim" data-action="palette-close"></div>
+  <div class="palette__box" role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="palette__input-row">
+      <svg class="ico" aria-hidden="true"><use href="#i-search"/></svg>
+      <input id="palette-input" class="palette__input" type="text" data-palette-input placeholder="Jump to a section, project or command" autocomplete="off" autocapitalize="off" spellcheck="false" role="combobox" aria-expanded="true" aria-controls="palette-list" aria-autocomplete="list">
+      <kbd>Esc</kbd>
+    </div>
+    <div class="palette__list" id="palette-list" role="listbox" data-palette-list></div>
+    <div class="palette__foot"><span><kbd>↑</kbd> <kbd>↓</kbd> move</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</div>
+
+<div class="lightbox" data-lightbox-root hidden role="dialog" aria-modal="true" aria-label="Image viewer">
+  <div class="lightbox__bar">
+    <span class="lightbox__title" data-lightbox-title></span>
+    <span data-lightbox-count></span>
+    <button class="btn btn--sm" type="button" data-action="lightbox-close"><svg class="ico" aria-hidden="true"><use href="#i-x"/></svg><span>Close</span></button>
+  </div>
+  <div class="lightbox__stage">
+    <img data-lightbox-img alt="">
+    <button class="lightbox__nav lightbox__nav--prev" type="button" data-action="lightbox-prev" aria-label="Previous image"><svg class="ico" aria-hidden="true"><use href="#i-chev-l"/></svg></button>
+    <button class="lightbox__nav lightbox__nav--next" type="button" data-action="lightbox-next" aria-label="Next image"><svg class="ico" aria-hidden="true"><use href="#i-chev-r"/></svg></button>
+  </div>
+  <p class="lightbox__cap" data-lightbox-cap></p>
+</div>
+
+<div aria-live="polite" class="sr-only" data-live></div>
+
+<script src="js/app.js" defer></script>
+<script src="js/gl.js" defer></script>
+<script src="js/data/hdmi-clip.js" defer></script>
+<script src="js/home.js" defer></script>
+<script src="js/electrical.js" defer></script>
+<script src="js/software.js" defer></script>
+<script src="js/mechanical.js" defer></script>
+<script src="js/prototypes.js" defer></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
