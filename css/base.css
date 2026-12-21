@@ -6,7 +6,6 @@
 @font-face { font-family: "Archivo"; src: url("../assets/fonts/archivo-var.woff2") format("woff2"); font-weight: 100 900; font-stretch: 62% 125%; font-style: normal; font-display: swap; }
 @font-face { font-family: "JetBrains Mono"; src: url("../assets/fonts/jetbrains-mono-var.woff2") format("woff2"); font-weight: 100 800; font-style: normal; font-display: swap; }
 @font-face { font-family: "JetBrains Mono"; src: url("../assets/fonts/jetbrains-mono-italic-var.woff2") format("woff2"); font-weight: 100 800; font-style: italic; font-display: swap; }
-@font-face { font-family: "Source Serif 4"; src: url("../assets/fonts/source-serif-4-var.woff2") format("woff2"); font-weight: 200 900; font-style: normal; font-display: swap; }
 
 :root {
   color-scheme: dark;
@@ -42,17 +41,14 @@
   --green-deep: #16825d;
   --green-wash: rgba(78, 201, 176, 0.12);
 
-  /* the torn résumé */
-  --paper: #ece7db;
-  --paper-fibre: #fbf9f4;
-  --ink: #22201c;
-  --ink-soft: #57534a;
+  /* warm accent, kept for heat in the drawings */
+  --hot: #ce9178;
+  --hot-bright: #f0a868;
 
   /* type */
   --font-display: "Archivo", "Arial Narrow", system-ui, sans-serif;
   --font-body: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, "Cascadia Code", "SF Mono", Consolas, monospace;
-  --font-paper: "Source Serif 4", Georgia, "Times New Roman", serif;
 
   /* metrics */
   --h-title: 40px;
@@ -388,6 +384,10 @@ kbd {
   *, *::before, *::after { animation-duration: 0.001ms !important; animation-iteration-count: 1 !important; transition-duration: 0.001ms !important; scroll-behavior: auto !important; }
 }
 
+/* Paper. The résumé tab prints as black on white (css/resume.css). Every other tab prints the way
+   it looks on screen, because its light text would vanish on white paper. */
 @media print {
-  body { background: #ffffff; color: #000000; }
+  html:not([data-page="resume"]), html:not([data-page="resume"]) body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  html[data-page="resume"], html[data-page="resume"] body { background: #ffffff; color: #000000; color-scheme: light; }
+  figure { break-inside: avoid; }
 }

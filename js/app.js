@@ -32,13 +32,14 @@
   WC.reducedMotion = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
 
   var PAGES = {
-    home: { file: 'resume.md', title: 'Résumé', icon: 'i-files' },
+    home: { file: 'README.md', title: 'Home', icon: 'i-home' },
     electrical: { file: 'electrical.sch', title: 'Electrical Engineering', icon: 'i-bolt' },
     software: { file: 'software.cs', title: 'Software Engineering', icon: 'i-code' },
     mechanical: { file: 'mechanical.step', title: 'Mechanical Engineering', icon: 'i-gear' },
-    prototypes: { file: 'prototypes.lab', title: 'Prototypes', icon: 'i-flask' }
+    prototypes: { file: 'prototypes.lab', title: 'Prototypes', icon: 'i-flask' },
+    resume: { file: 'resume.md', title: 'Résumé', icon: 'i-files' }
   };
-  var ORDER = ['home', 'electrical', 'software', 'mechanical', 'prototypes'];
+  var ORDER = ['home', 'electrical', 'software', 'mechanical', 'prototypes', 'resume'];
   WC.PAGES = PAGES;
 
   /* ---------- tiny event bus and page registry ---------- */
@@ -135,6 +136,7 @@
       var prev = current;
       current = id;
       WC.page = id;
+      doc.documentElement.setAttribute('data-page', id);
       $$('[data-crumb-file], [data-outline-file]').forEach(function (n) { n.textContent = PAGES[id].file; });
       doc.title = (id === 'home' ? 'Kyle Wharton · Engineering portfolio' : PAGES[id].title + ' · Kyle Wharton');
       buildOutline();
@@ -256,8 +258,12 @@
     var it = lb.items[lb.index];
     var rootEl = $('[data-lightbox-root]');
     var img = $('[data-lightbox-img]', rootEl);
-    img.src = it.src;
-    img.alt = it.alt || it.title || '';
+    var node = $('[data-lightbox-node]', rootEl);
+    node.textContent = '';
+    node.hidden = !it.render;
+    img.hidden = !!it.render;
+    if (it.render) { img.removeAttribute('src'); it.render(node); }      /* a drawing made on the spot, not an image file */
+    else { img.src = it.src; img.alt = it.alt || it.title || ''; }
     $('[data-lightbox-title]', rootEl).textContent = it.title || '';
     $('[data-lightbox-cap]', rootEl).textContent = it.cap || '';
     $('[data-lightbox-count]', rootEl).textContent = lb.items.length > 1 ? (lb.index + 1) + ' / ' + lb.items.length : '';
@@ -277,12 +283,18 @@
       var rootEl = $('[data-lightbox-root]');
       if (rootEl.hidden) return;
       rootEl.hidden = true;
+      $('[data-lightbox-node]', rootEl).textContent = '';
       doc.body.style.overflow = '';
       if (lb.opener && lb.opener.focus) lb.opener.focus();
     },
     step: function (d) {
       if (lb.items.length < 2) return;
       lb.index = (lb.index + d + lb.items.length) % lb.items.length;
+      lbRender();
+    },
+    show: function (i) {
+      if (i < 0 || i >= lb.items.length) return;
+      lb.index = i;
       lbRender();
     },
     isOpen: function () { return !$('[data-lightbox-root]').hidden; }
@@ -305,7 +317,8 @@
     });
     items.push({ group: 'Commands', label: 'Copy email address', sub: 'command', icon: 'i-copy', keys: 'contact mail', run: function () { var v = contactValue('email'); if (v) WC.copy(v, 'Email address'); } });
     items.push({ group: 'Commands', label: 'Copy phone number', sub: 'command', icon: 'i-phone', keys: 'contact call', run: function () { var v = contactValue('phone'); if (v) WC.copy(v, 'Phone number'); } });
-    items.push({ group: 'Commands', label: 'Rip or reassemble the résumé', sub: 'command', icon: 'i-rip', keys: 'resume tear paper whole', run: function () { WC.go('#home'); setTimeout(function () { WC.emit('resume-toggle'); }, 60); } });
+    items.push({ group: 'Commands', label: 'Print the résumé or save it as a PDF', sub: 'command', icon: 'i-print', keys: 'resume cv paper pdf download', run: function () { WC.go('#resume'); setTimeout(printPage, 350); } });
+    items.push({ group: 'Commands', label: 'Pause or play the prototype line-up', sub: 'command', icon: 'i-play', keys: 'carousel rotate turntable stop', run: function () { WC.go('#home'); setTimeout(function () { WC.emit('lineup-toggle'); }, 60); } });
     items.push({ group: 'Commands', label: 'Toggle outline panel', sub: 'command', icon: 'i-outline', keys: 'sidebar layout', run: toggleOutline });
     items.push({ group: 'Commands', label: 'Back to top of this tab', sub: 'command', icon: 'i-arrow-d', keys: 'scroll start', run: function () { activate(current, null, true); } });
     return items;
@@ -402,6 +415,8 @@
     window.dispatchEvent(new Event('resize'));
   }
 
+  function printPage() { try { window.print(); } catch (e) { /* printing is switched off in some embedded views */ } }
+
   function crumbMenu(open) {
     var menu = $('[data-crumb-menu]');
     var btn = $('[data-action="crumb-menu"]');
@@ -432,6 +447,7 @@
       if (a === 'palette-close') { paletteClose(); return; }
       if (a === 'toggle-outline') { toggleOutline(); return; }
       if (a === 'crumb-menu') { crumbMenu(); return; }
+      if (a === 'print') { printPage(); return; }
       if (a === 'lightbox-close') { WC.lightbox.close(); return; }
       if (a === 'lightbox-prev') { WC.lightbox.step(-1); return; }
       if (a === 'lightbox-next') { WC.lightbox.step(1); return; }
@@ -520,6 +536,15 @@
     }
   }
 
+  /* The tab strip scrolls sideways where six tabs do not fit; mark the sides that still hide some. */
+  function tabEdges() {
+    var strip = $('.tabstrip');
+    if (!strip) return;
+    var max = strip.scrollWidth - strip.clientWidth;
+    strip.classList.toggle('more-left', strip.scrollLeft > 6);
+    strip.classList.toggle('more-right', strip.scrollLeft < max - 6);
+  }
+
   function init() {
     var apple = /Mac|iPhone|iPad/.test(navigator.platform || '');
     $$('[data-kbd-mod]').forEach(function (n) { n.textContent = apple ? '\u2318K' : 'Ctrl K'; });
@@ -529,6 +554,9 @@
     doc.addEventListener('keydown', onKey);
     window.addEventListener('scroll', onScroll, { passive: true });
     window.addEventListener('resize', onScroll);
+    window.addEventListener('resize', tabEdges);
+    $('.tabstrip').addEventListener('scroll', tabEdges, { passive: true });
+    try { doc.fonts.ready.then(tabEdges); } catch (e) { /* the widths are checked again on the first resize or scroll */ }
     try { history.scrollRestoration = 'manual'; } catch (e) { /* the router places the page itself */ }
     window.addEventListener('hashchange', function () { var fromLink = Date.now() - linkAt < 1500; linkAt = 0; route(fromLink); });
     $('[data-palette-input]').addEventListener('input', function () { pal.sel = 0; paletteRender(); });
@@ -545,6 +573,7 @@
     clock();
     setInterval(clock, 30000);
     route(false);
+    tabEdges();
     root.classList.add('is-ready');
   }
 

@@ -25,7 +25,7 @@
     note: 'M6 3h12v18H6z M9 8h6 M9 12h6 M9 16h4',
     server: 'M4 4h16v6H4z M4 14h16v6H4z M7 7h.01 M7 17h.01',
     erp: 'M3 21V10l6 3v-3l6 3V5h6v16z M7 17h2 M12 17h2 M17 17h2',
-    cloud: 'M7 18a4 4 0 0 1-.6-7.96A6 6 0 0 1 18 9.5a4.25 4.25 0 0 1-.5 8.5z',
+    people: 'M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z M2.5 20a6.5 6.5 0 0 1 13 0z M16.5 11a3 3 0 1 0-1.4-5.6 M17.5 14.2A5.5 5.5 0 0 1 21.5 20h-3',
     mirror: 'M4 8h14l-3.5-3.5 M20 16H6l3.5 3.5',
     x: 'M6 6l12 12 M18 6L6 18',
     pin: 'M9 3h6l-1 6 3 3H7l3-3z M12 12v9',
@@ -63,14 +63,14 @@
       cap: 'SharePoint: the sites people actually use, browsed like folders, with the open issue count on the tab. File search sits at the bottom.' },
     { id: 'onenote', title: 'OneNote', color: '#7719AA', icon: I.note, views: ['Scratch pad', 'Notebook', 'AI'],
       cap: 'OneNote: a scratch pad that is always one click away, the full notebook tree, and a view for the AI assistant chosen in Settings.' },
-    { id: 'nas', title: 'NAS', color: '#6B7078', icon: I.server, views: ['Engineering', 'Released', 'Projects'],
+    { id: 'files', title: 'File server', color: '#6B7078', icon: I.server, views: ['Engineering', 'Released', 'Projects'],
       cap: 'The file server: its top folders are the views, and the PC health watchdog lives underneath them.' },
-    { id: 'syteline', title: 'SyteLine', color: '#E2231A', icon: I.erp, dev: true,
-      cap: 'In development: the tab is in the dock, the panel is not finished, and the application says so.' },
-    { id: 'salesforce', title: 'Salesforce', color: '#00A1E0', icon: I.cloud, dev: true,
-      cap: 'In development: the tab is in the dock, the panel is not finished, and the application says so.' },
-    { id: 'xmirror', title: 'X-Mirror', color: '#6ABD45', icon: I.mirror, glow: '#8FDD6A', views: ['Storage', 'Activity', 'Schedule', 'Folders'],
-      cap: 'X-Mirror: what is mirrored to SharePoint, what is waiting for approval, and when the next night run starts.' }
+    { id: 'erp', title: 'ERP', color: '#C8642B', icon: I.erp, dev: true,
+      cap: 'In development: the tab for the ERP system is in the dock, the panel is not finished, and the application says so.' },
+    { id: 'crm', title: 'CRM', color: '#B0508E', icon: I.people, dev: true,
+      cap: 'In development: the tab for the CRM system is in the dock, the panel is not finished, and the application says so.' },
+    { id: 'mirror', title: 'Mirror', color: '#6ABD45', icon: I.mirror, glow: '#8FDD6A', views: ['Storage', 'Activity', 'Schedule', 'Folders'],
+      cap: 'Mirror: what is copied to cloud storage overnight, what is waiting for approval, and when the next night run starts.' }
   ];
   var TAB = {};
   TABS.forEach(function (t) { TAB[t.id] = t; });
@@ -79,7 +79,7 @@
 
   var SEED = {
     mail: [
-      { id: 1, box: 'Inbox', from: 'Priya', internal: true, subj: 'Rev C schematic set', time: '9:12 AM', unread: true,
+      { id: 1, box: 'Inbox', from: 'Priya', internal: true, subj: 'Schematic set, new revision', time: '9:12 AM', unread: true,
         body: ['Printed the 11 × 17 book this morning. Two notes on the safety sheet, both small: one wire number repeats, and I could not find one door switch tag on the wiring view.', 'Otherwise this is the cleanest set we have had. Thanks for turning it around so fast.'] },
       { id: 2, box: 'Inbox', from: 'Marcus', internal: true, subj: 'EMC bay on Thursday', time: '8:47 AM', unread: true,
         body: ['The bay is booked from 8 to 12 on Thursday. I will bring both antennas and the tripod.', 'Can you have the high-activity recipe loaded before we start?'] },
@@ -94,7 +94,7 @@
     ],
     chats: [
       { id: 'floor', name: 'Assembly floor', unopened: true, reply: 'Found it, thanks.',
-        msgs: [['Station 3', 'Which sheet shows the door switch wiring?'], ['Station 3', 'We have the Rev C book open.']] },
+        msgs: [['Station 3', 'Which sheet shows the door switch wiring?'], ['Station 3', 'We have the new book open.']] },
       { id: 'priya', name: 'Priya', unopened: true, reply: 'Perfect.',
         msgs: [['Priya', 'Notes on the safety sheet are in your inbox.']] },
       { id: 'controls', name: 'Controls team', unopened: false, reply: 'Sounds good.',
@@ -106,12 +106,12 @@
     ],
     approval: true,
     paused: false,
-    scratch: 'Rev C follow-ups\n- repeated wire number, safety sheet\n- door switch tag on the wiring view\n- load the high-activity recipe before Thursday',
+    scratch: 'Schematic follow-ups\n- repeated wire number, safety sheet\n- door switch tag on the wiring view\n- load the high-activity recipe before Thursday',
     spPath: [],
     nasPath: {}
   };
   var SITES = {
-    'UltraMAX': { 'Drawings': ['Electrical set, Rev C.pdf', 'Pneumatic layout.pdf'], 'Manuals': ['Operator manual.pdf', 'Service manual.pdf'], 'Test records': ['EMC scan plan.docx'] },
+    'Machines': { 'Drawings': ['Electrical set.pdf', 'Pneumatic layout.pdf'], 'Manuals': ['Operator manual.pdf', 'Service manual.pdf'], 'Test records': ['EMC scan plan.docx'] },
     'Document Manager': { 'Releases': ['Setup 0.17.13.exe', 'Release notes.docx'], 'Guides': ['Install guide for IT.pdf'] },
     'Engineering': { 'Standards': ['Drafting standard.pdf', 'Wire colour codes.pdf'], 'Templates': ['Title block.dwt'] },
     'Production': { 'Work instructions': ['Final test checklist.pdf'] },
@@ -119,8 +119,8 @@
     'Service': { 'Field reports': ['Visit report template.docx'] }
   };
   var NAS = {
-    'Engineering': { 'Drawings': ['E05 motion control.dwg', 'W05 motion control.dwg', 'Title block.dwt'], 'Schematic generator': ['build.py', 'sheets.json'], 'Reference': ['Panel reference mat.pdf'] },
-    'Released': { 'Manuals': ['Operator manual.pdf'], 'Drawing sets': ['Electrical set, Rev C.pdf'] },
+    'Engineering': { 'Drawings': ['EX-E05 gantry axes.dwg', 'EX-W05 gantry axes.dwg', 'Title block.dwt'], 'Schematic generator': ['build.py', 'sheets.json'], 'Reference': ['Panel reference mat.pdf'] },
+    'Released': { 'Manuals': ['Operator manual.pdf'], 'Drawing sets': ['Electrical set.pdf'] },
     'Projects': { 'EMC pre-compliance': ['Scan plan.docx', 'Scans, week 49.zip'], 'Controller study': ['Options compared.xlsx'] }
   };
   var SEARCH = [];
@@ -165,7 +165,7 @@
       }
       if (id === 'teams') return { red: S.chats.filter(function (c) { return c.unopened; }).length, yel: 0, what: 'unopened chats' };
       if (id === 'sharepoint') return { red: S.issues.filter(function (i) { return i[1] === 'open'; }).length, yel: 0, what: 'open issues' };
-      if (id === 'xmirror') return { red: S.approval ? 1 : 0, yel: 0, what: 'waiting for approval' };
+      if (id === 'mirror') return { red: S.approval ? 1 : 0, yel: 0, what: 'waiting for approval' };
       return { red: 0, yel: 0, what: '' };
     }
 
@@ -178,7 +178,7 @@
       }).join('');
       screen.innerHTML =
         '<div class="dmp-desk" data-desk>' +
-          '<div class="dmp-win" aria-hidden="true"><div class="dmp-win__bar"><i></i><i></i><i></i><span>UMX-232-E05.dwg</span></div>' +
+          '<div class="dmp-win" aria-hidden="true"><div class="dmp-win__bar"><i></i><i></i><i></i><span>EX-E05 gantry axes.dwg</span></div>' +
             '<svg class="dmp-win__body" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice"><g class="w-grid"><path d="M0 40H400M0 80H400M0 120H400M0 160H400M0 200H400M50 0V240M100 0V240M150 0V240M200 0V240M250 0V240M300 0V240M350 0V240"/></g>' +
             '<g class="w-box"><rect x="40" y="36" width="56" height="88"/><rect x="150" y="30" width="60" height="60"/><rect x="150" y="116" width="60" height="84"/><rect x="266" y="46" width="62" height="110"/></g>' +
             '<g class="w-wire"><path d="M96 52H150M96 70H128V134H150M96 88H118V160H150M210 44H266M210 62H240V80H266M210 140H246V112H266M210 170H252V138H266"/></g></svg></div>' +
@@ -213,11 +213,11 @@
         var c = counts(t.id);
         var open = S.open === t.id;
         b.setAttribute('aria-pressed', open ? 'true' : 'false');
-        b.classList.toggle('is-paused', t.id === 'xmirror' && S.paused);
+        b.classList.toggle('is-paused', t.id === 'mirror' && S.paused);
         var red = $('[data-bub="red"]', b), yel = $('[data-bub="yel"]', b);
         red.hidden = !c.red; red.textContent = c.red;
         yel.hidden = !c.yel; yel.textContent = c.yel;
-        var tip = t.title + (t.dev ? ' — in development; click to open' : (t.id === 'xmirror' && S.paused ? ' — paused (right-click to resume)' : ' — click to open; right-click for the menu'));
+        var tip = t.title + (t.dev ? ' — in development; click to open' : (t.id === 'mirror' && S.paused ? ' — paused (right-click to resume)' : ' — click to open; right-click for the menu'));
         $('[data-tip]', b).textContent = tip;
         b.setAttribute('aria-label', t.title + (c.red ? ', ' + c.red + ' ' + c.what : '') + (c.yel ? ', ' + c.yel + ' not yet replied' : '') + (t.dev ? ', in development' : ''));
       });
@@ -275,7 +275,7 @@
         for (var i = 0; i < first; i++) cells += '<span></span>';
         for (var d = 1; d <= days; d++) cells += '<span class="dmp-cal__day' + (d === today ? ' is-today' : '') + (busy[d] ? ' has-ev' : '') + '">' + d + '</span>';
         return '<div class="dmp-cal"><div class="dmp-cal__title">' + now.toLocaleString('en-US', { month: 'long' }) + ' ' + y + '</div><div class="dmp-cal__grid">' + cells + '</div></div>' +
-          '<div class="dmp-list"><div class="dmp-ev"><b>9:30 AM</b><span>Design review, Rev C</span></div><div class="dmp-ev"><b>1:00 PM</b><span>EMC bay walk-through</span></div></div>';
+          '<div class="dmp-list"><div class="dmp-ev"><b>9:30 AM</b><span>Design review, schematic set</span></div><div class="dmp-ev"><b>1:00 PM</b><span>EMC bay walk-through</span></div></div>';
       }
       if (view === 'Calls') {
         return '<div class="dmp-field"><label class="sr-only" for="dmp-call-box">Number, name or email</label><input id="dmp-call-box" type="text" data-call-input placeholder="Number, name or email" autocomplete="off"></div>' +
@@ -310,7 +310,7 @@
       } else {
         body = tree('Departments', SITES, S.spPath, 'sp-open', 'sp-back', function () {
           var open = counts('sharepoint').red;
-          return '<div class="dmp-list">' + row(I.share, 'UltraMAX', 'site', 'data-act="sp-open" data-name="UltraMAX"') +
+          return '<div class="dmp-list">' + row(I.share, 'Machines', 'site', 'data-act="sp-open" data-name="Machines"') +
             row(I.note, 'Issue Tracker', 'list', 'data-act="sp-open" data-name="Issue Tracker"', open ? '<i class="dmp-count">' + open + ' open</i>' : '') +
             row(I.share, 'Document Manager', 'site', 'data-act="sp-open" data-name="Document Manager"') +
             '<p class="dmp-sub">Department sites</p>' +
@@ -326,12 +326,12 @@
           '<label class="sr-only" for="dmp-scratch">Scratch pad</label><textarea id="dmp-scratch" class="dmp-scratch" data-scratch spellcheck="false">' + esc(S.scratch) + '</textarea><p class="dmp-foot">One page that is always here. In the app you can drop files on it.</p>';
       }
       if (view === 'Notebook') {
-        return '<div class="dmp-nb"><details open><summary>Engineering notebook</summary><details open><summary>UltraMAX</summary><p>Rev C follow-ups</p><p>Safety circuit review</p></details><details><summary>EMC</summary><p>Scan plan</p><p>Antenna positions</p></details><details><summary>Meetings</summary><p>Design review</p></details></details></div>';
+        return '<div class="dmp-nb"><details open><summary>Engineering notebook</summary><details open><summary>Schematics</summary><p>Schematic follow-ups</p><p>Safety circuit review</p></details><details><summary>EMC</summary><p>Scan plan</p><p>Antenna positions</p></details><details><summary>Meetings</summary><p>Design review</p></details></details></div>';
       }
       return '<p class="dmp-lede">Chat with the AI agent. Settings changes which one.</p>' + empty('In the app this view hosts the chosen assistant in an embedded browser. It is left empty in the web demo.');
     };
 
-    VIEW.nas = function (view) {
+    VIEW.files = function (view) {
       var path = S.nasPath[view] || [];
       var data = {}; data[view] = NAS[view];
       var body;
@@ -346,10 +346,10 @@
         '<div class="dmp-meter"><span>CPU</span><i style="--v:14%"></i><b>14%</b></div><div class="dmp-meter"><span>RAM</span><i style="--v:41%"></i><b>41%</b></div><div class="dmp-meter"><span>Disk</span><i style="--v:63%"></i><b>63%</b></div></div>';
     };
 
-    VIEW.xmirror = function (view) {
+    VIEW.mirror = function (view) {
       if (view === 'Storage') {
-        return (S.paused ? '<p class="dmp-warn">' + ico(I.pause) + 'X-Mirror is paused. Right-click the tab to resume.</p>' : '') +
-          (S.approval ? '<div class="dmp-approve"><b>1 file over 5 GB is waiting for your approval</b><span>Line scan capture.zip · 7.4 GB</span><div class="dmp-actions"><button class="dmp-btn dmp-btn--go" type="button" data-act="approve">' + ico(I.check) + 'Approve</button><button class="dmp-btn" type="button" data-act="approve">Leave out</button></div></div>' : '') +
+        return (S.paused ? '<p class="dmp-warn">' + ico(I.pause) + 'The mirror is paused. Right-click the tab to resume.</p>' : '') +
+          (S.approval ? '<div class="dmp-approve"><b>1 large file is waiting for your approval</b><span>Line scan capture.zip · 7.4 GB</span><div class="dmp-actions"><button class="dmp-btn dmp-btn--go" type="button" data-act="approve">' + ico(I.check) + 'Approve</button><button class="dmp-btn" type="button" data-act="approve">Leave out</button></div></div>' : '') +
           '<div class="dmp-list"><div class="dmp-mirror"><span>Engineering</span><em>up to date</em></div><div class="dmp-mirror"><span>Released</span><em>up to date</em></div><div class="dmp-mirror"><span>Projects</span><em' + (S.approval ? ' class="is-wait">1 waiting' : '>up to date') + '</em></div></div>';
       }
       if (view === 'Activity') {
@@ -358,11 +358,11 @@
           '<p class="dmp-sub">By file type</p><div class="dmp-types"><span style="--v:52%">drawings</span><span style="--v:31%">documents</span><span style="--v:17%">images</span></div>';
       }
       if (view === 'Schedule') {
-        return '<div class="dmp-kv"><span>Night window</span><b>10:00 PM to 5:00 AM</b><span>Next run</span><b>' + (S.paused ? 'paused' : 'tonight') + '</b></div>' +
+        return '<div class="dmp-kv"><span>Night window</span><b>11:00 PM to 4:00 AM</b><span>Next run</span><b>' + (S.paused ? 'paused' : 'tonight') + '</b></div>' +
           '<div class="dmp-actions"><button class="dmp-btn' + (S.paused ? ' dmp-btn--go' : '') + '" type="button" data-act="pause">' + ico(S.paused ? I.play : I.pause) + (S.paused ? 'Resume mirroring' : 'Pause mirroring') + '</button></div>' +
-          '<p class="dmp-sub">Rules in effect</p><div class="dmp-list"><div class="dmp-mirror"><span>Files over 5 GB</span><em>ask first</em></div><div class="dmp-mirror"><span>Temporary files</span><em>left out</em></div></div>';
+          '<p class="dmp-sub">Rules in effect</p><div class="dmp-list"><div class="dmp-mirror"><span>Very large files</span><em>ask first</em></div><div class="dmp-mirror"><span>Temporary files</span><em>left out</em></div></div>';
       }
-      return '<p class="dmp-sub">Mirrored</p><div class="dmp-list">' + ['Engineering', 'Released', 'Projects'].map(function (n) { return row(I.folder, n, 'to SharePoint'); }).join('') + '</div><p class="dmp-sub">Left out</p><div class="dmp-list">' + row(I.folder, 'Temp', 'never mirrored') + '</div>';
+      return '<p class="dmp-sub">Mirrored</p><div class="dmp-list">' + ['Engineering', 'Released', 'Projects'].map(function (n) { return row(I.folder, n, 'to cloud storage'); }).join('') + '</div><p class="dmp-sub">Left out</p><div class="dmp-list">' + row(I.folder, 'Temp', 'never mirrored') + '</div>';
     };
 
     function renderPanel(focusFirst) {
@@ -409,7 +409,7 @@
       var t = TAB[id] || TAB[S.open] || TABS[0];
       S.menuFor = t.id;
       function item(label, icon, act) { return '<button class="dmp-menu__item" type="button" role="menuitem" data-menu-act="' + act + '">' + ico(icon) + '<span>' + esc(label) + '</span></button>'; }
-      ui.menu.innerHTML = (t.id === 'xmirror' ? item(S.paused ? 'Resume mirroring' : 'Pause mirroring', S.paused ? I.play : I.pause, 'pause') + '<hr>' : '') +
+      ui.menu.innerHTML = (t.id === 'mirror' ? item(S.paused ? 'Resume mirroring' : 'Pause mirroring', S.paused ? I.play : I.pause, 'pause') + '<hr>' : '') +
         item('Open ' + t.title, I.ext, 'open-app') + '<hr>' + item('Tools', I.tools, 'tools') + item('Update', I.download, 'update') + item('Settings', I.cog, 'demo') +
         item('Uninstall', I.bin, 'demo') + item('Privacy settings', I.lock, 'demo') + item('Program info', I.info, 'info') + item('Submit feedback', I.send, 'demo') + '<hr>' + item('Close', I.x, 'quit');
       ui.menu.hidden = false;
@@ -450,7 +450,7 @@
     }
     function setPaused(p) {
       S.paused = p;
-      toast(p ? 'X-Mirror is paused. Right-click the tab to resume.' : 'X-Mirror is mirroring again.');
+      toast(p ? 'The mirror is paused. Right-click the tab to resume.' : 'The mirror is running again.');
       render();
     }
 
@@ -495,8 +495,8 @@
         case 'sp-open': S.spPath.push(node.getAttribute('data-name')); render({ focus: true }); break;
         case 'sp-back': S.spPath.pop(); render({ focus: true }); break;
         case 'issue-close': S.issues[+node.getAttribute('data-n')][1] = 'closed'; render(); toast('Issue closed. The count on the tab went down.'); break;
-        case 'nas-open': S.nasPath[S.view.nas] = [node.getAttribute('data-name')]; render({ focus: true }); break;
-        case 'nas-back': S.nasPath[S.view.nas] = []; render({ focus: true }); break;
+        case 'nas-open': S.nasPath[S.view.files] = [node.getAttribute('data-name')]; render({ focus: true }); break;
+        case 'nas-back': S.nasPath[S.view.files] = []; render({ focus: true }); break;
         case 'copy-path': toast('Path copied. (Demo: your clipboard was not touched.)'); break;
         case 'approve': S.approval = false; render(); toast('Done. Nothing is waiting for approval.'); break;
         case 'pause': setPaused(!S.paused); break;
@@ -524,7 +524,7 @@
     }
 
     /* ----- tour ----- */
-    var TOUR = [['outlook', 'Inbox'], ['teams', 'Chats'], ['teams', 'Calendar'], ['sharepoint', 'Departments'], ['onenote', 'Scratch pad'], ['nas', 'Engineering'], ['xmirror', 'Storage'], ['xmirror', 'Activity']];
+    var TOUR = [['outlook', 'Inbox'], ['teams', 'Chats'], ['teams', 'Calendar'], ['sharepoint', 'Departments'], ['onenote', 'Scratch pad'], ['files', 'Engineering'], ['mirror', 'Storage'], ['mirror', 'Activity']];
     function tourStep() {
       var s = TOUR[tour.step % TOUR.length];
       S.open = s[0]; S.view[s[0]] = s[1]; S.mailOpen = 0; S.replying = false; S.chatOpen = ''; S.spPath = [];
@@ -651,7 +651,7 @@
     convert: ['11 files · 2,263 lines', 'Converters', 'Image, PDF, Office, vector and CAD conversion behind one small interface, including a renderer that turns drawings into PDF and a reader for layered image files.', ['Drawing to PDF · 531', 'Layered image reader · 269', 'SVG to PDF · 219', 'CAD converter · 209']],
     overlay: ['6 files · 2,067 lines', 'Overlay windows', 'The larger windows that open over the desktop: the tools window with its file organizer and drive mapping, settings and program information.', ['Overlay window · 732', 'Tools window · 510', 'Settings · 323']],
     tray: ['4 files · 1,213 lines', 'Tray and corner tabs', 'The tray icon, the corner tabs window, a communications bar and a watcher that notices finished downloads.', ['Corner tabs · 548', 'Communications bar · 304', 'Tray icon · 242']],
-    platform: ['6 files · 777 lines', 'Platform', 'Everything about running on many desks: finding and installing updates, counting which tools are actually used, and routing file server requests through the gateway.', ['Gateway client · 183', 'Update service · 145', 'Usage tracker · 135']],
+    platform: ['6 files · 777 lines', 'Platform', 'Everything about running on many desks: finding and installing updates, counting which tools are actually used, and reaching the file server.', ['File server client · 183', 'Update service · 145', 'Usage tracker · 135']],
     entry: ['3 files · 601 lines', 'Entry and test window', 'Application start-up, plus a test window that exercises every Microsoft 365 call so the connection can be proven before a panel is built on it.', ['Test window · 384', 'Pointers · 115', 'App start · 102']]
   };
 

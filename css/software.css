@@ -191,7 +191,7 @@ button.dmp-row:hover { background: var(--d-hover); }
 .dmp-meter i { height: 5px; border-radius: 3px; background: linear-gradient(90deg, var(--d-green) var(--v), var(--d-hover) var(--v)); }
 .dmp-meter b { text-align: right; font-weight: 600; color: var(--d-ink); }
 
-/* x-mirror */
+/* mirror */
 .dmp-approve { display: grid; gap: 6px; padding: 10px; border-radius: 6px; border: 1px solid var(--d-accent); background: rgba(255, 196, 0, 0.07); }
 .dmp-approve span { color: #C9CED4; }
 .dmp-warn { display: flex; align-items: center; gap: 8px; padding: 8px 10px; border-radius: 6px; background: rgba(255, 196, 0, 0.1); color: var(--d-accent); }

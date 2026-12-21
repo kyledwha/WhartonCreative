@@ -1,0 +1,158 @@
+/* Wharton Creative · resume.css
+   The résumé tab: a plain, readable résumé in the site's own type, and a print layout that turns
+   the same markup into black on white paper. */
+
+/* ---------- header ---------- */
+
+.cv-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 18px 40px; }
+.cv-head__role { display: flex; flex-wrap: wrap; gap: 2px 18px; margin-top: 16px; font: 500 0.86rem/1.5 var(--font-mono); color: var(--blue-pale); }
+.cv-head__role span::before { content: "/ "; color: var(--fg-mute); }
+.cv-head__contact { display: grid; gap: 7px; font: 400 0.82rem/1.4 var(--font-mono); color: var(--fg); }
+.cv-head__contact li { display: flex; align-items: center; gap: 10px; }
+.cv-head__contact .ico { width: 15px; height: 15px; color: var(--green); }
+.cv-head__contact a { color: var(--fg-strong); }
+.cv-hero .cv-profile { margin-top: 26px; max-width: 70ch; }
+.cv-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+.cv-stats { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+@media (max-width: 1100px) { .cv-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .cv-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* ---------- experience ---------- */
+
+.timeline { display: grid; }
+.job { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: clamp(18px, 4vw, 60px); padding-block: 32px; border-top: 1px solid var(--line); }
+.job:first-child { border-top: 0; padding-top: 0; }
+.job:last-child { padding-bottom: 0; }
+.job__when { display: grid; align-content: start; gap: 5px; }
+.job__dates { font: 500 0.82rem/1.3 var(--font-mono); color: var(--green); }
+.job__org { font: 720 1.24rem/1.15 var(--font-display); font-stretch: 108%; color: var(--fg-strong); }
+.job__place { font: 400 0.74rem/1.4 var(--font-mono); color: var(--fg-mute); }
+.job__what .h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 3px 10px; margin-bottom: 14px; }
+.job__tag { font: 400 0.72rem/1.3 var(--font-mono); color: var(--blue-pale); white-space: nowrap; }
+.job__diffs, .job__links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 18px; }
+.job__links { margin-top: 12px; }
+.job__links .chip { transition: background-color 0.15s, border-color 0.15s; }
+.job__links .chip:hover { text-decoration: none; background: rgba(55, 148, 255, 0.22); border-color: var(--blue); }
+.job__links .ico { width: 13px; height: 13px; }
+
+/* ---------- education ---------- */
+
+.degrees { display: grid; border-top: 1px solid var(--line); }
+.degree { display: grid; grid-template-columns: 98px minmax(0, 1fr) auto; gap: 18px; align-items: center; padding: 18px 2px; border-bottom: 1px solid var(--line); }
+.degree__lvl { font: 800 1.5rem/1 var(--font-display); font-stretch: 122%; color: var(--blue-soft); letter-spacing: -0.01em; }
+.degree--lead .degree__lvl { color: var(--green); }
+.degree p { margin-top: 2px; font: 400 0.78rem/1.4 var(--font-mono); color: var(--fg-dim); }
+.degree__yr { font: 400 0.76rem/1.3 var(--font-mono); color: var(--fg-mute); white-space: nowrap; }
+.certs__list { display: grid; gap: 11px; }
+.certs__list li { display: flex; align-items: flex-start; gap: 10px; font-size: 0.94rem; line-height: 1.35; color: var(--fg); }
+.certs__list .ico { width: 16px; height: 16px; margin-top: 2px; color: var(--green); }
+
+/* ---------- skills ---------- */
+
+.skills { border-bottom: 1px solid var(--line); }
+.skill-row { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 20px; align-items: start; padding: 18px 0; border-top: 1px solid var(--line); }
+.skill-row__name { display: flex; align-items: center; gap: 10px; font: 650 1.02rem/1.3 var(--font-display); font-stretch: 104%; color: var(--fg-strong); padding-top: 1px; }
+.skill-row__name .ico { color: var(--blue); width: 17px; height: 17px; }
+.skill-row:nth-child(even) .skill-row__name .ico { color: var(--green); }
+
+/* ---------- inventions ---------- */
+
+.cv-list { border-bottom: 1px solid var(--line); }
+.cv-list > li { display: grid; grid-template-columns: 250px minmax(0, 1fr) auto; gap: 12px 20px; align-items: start; padding: 20px 0; border-top: 1px solid var(--line); }
+.cv-list__tags { display: flex; flex-wrap: wrap; gap: 6px; align-content: start; margin-top: 1px; }
+.cv-list p { margin-top: 6px; max-width: 62ch; color: var(--fg); }
+.cv-list__go { display: inline-flex; align-items: center; gap: 7px; margin-top: 2px; font: 500 0.78rem/1.3 var(--font-mono); color: var(--blue-pale); white-space: nowrap; }
+.cv-list__go .ico { width: 14px; height: 14px; transition: transform 0.25s var(--ease); }
+.cv-list__go:hover { text-decoration: none; color: var(--fg-strong); }
+.cv-list__go:hover .ico { transform: translateX(4px); }
+
+/* ---------- small screens ---------- */
+
+@media (max-width: 760px) {
+  .job { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .skill-row { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .degree { grid-template-columns: 84px minmax(0, 1fr); gap: 4px 14px; }
+  .degree__lvl { font-size: 1.3rem; }
+  .degree__yr { grid-column: 2; }
+  .cv-list > li { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* ---------- paper ---------- */
+
+@media print {
+  @page { margin: 13mm 14mm; }
+
+  /* the editor chrome stays on screen */
+  .titlebar, .rail, .tabstrip, .crumbs, .outline, .statusbar, .palette, .lightbox, .skip, .toast,
+  .next-tab, .colophon, .cv-actions, .hero__file, .job__links, .cv-list__go { display: none !important; }
+  .workbench { margin: 0; padding: 0; }
+  .editor { display: block; }
+  .page.is-active { animation: none; min-height: 0; }
+
+  /* white paper under the résumé even where the rest of the site prints dark (see base.css) */
+  #resume {
+    background: #ffffff;
+    --fg: #222222; --fg-strong: #000000; --fg-dim: #3f3f3f; --fg-mute: #555555;
+    --line: #cfcfcf; --line-strong: #a8a8a8;
+    --bg-raised: #ffffff; --bg-inset: #ffffff; --bg-hover: #ffffff;
+    --blue: #0b5cad; --blue-soft: #0b5cad; --blue-pale: #0b5cad; --blue-wash: transparent;
+    --green: #0f6e56; --green-soft: #1d6b33; --green-comment: #4b4b4b; --green-wash: transparent;
+    color: #222222; font-size: 10pt; line-height: 1.45;
+  }
+  #resume .wrap { max-width: none; padding: 0; }
+  #resume .hero { padding: 0; }
+  #resume .sec { padding-block: 13pt 0; border-top: 0; }
+  #resume .sec-head { margin-bottom: 7pt; padding-bottom: 3pt; border-bottom: 1.2pt solid #000000; break-after: avoid; }
+  #resume .kicker { display: none; }
+  #resume .h1 { font-size: 26pt; letter-spacing: 0; }
+  #resume .h2 { font-size: 11pt; font-stretch: 100%; letter-spacing: 0.12em; text-transform: uppercase; }
+  #resume .h3 { font-size: 10.5pt; }
+  #resume .lead { font-size: 10pt; line-height: 1.5; max-width: none; }
+  #resume a { color: inherit; text-decoration: none; }
+
+  .cv-head { align-items: flex-end; }
+  .cv-head__role { margin-top: 5pt; font-size: 9pt; }
+  .cv-head__contact { gap: 2pt; font-size: 8.5pt; }
+  .cv-head__contact .ico { width: 9pt; height: 9pt; }
+  .cv-hero .cv-profile { margin-top: 10pt; }
+
+  #resume .stats { margin-top: 10pt; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 0; background: none; border: 0.6pt solid var(--line-strong); border-radius: 0; }
+  #resume .stat { padding: 6pt 7pt; border-left: 0.6pt solid var(--line); }
+  #resume .stat:first-child { border-left: 0; }
+  #resume .stat__n { font-size: 13pt; }
+  #resume .stat__l { margin-top: 3pt; font-size: 6.6pt; line-height: 1.3; }
+
+  .job { grid-template-columns: 112pt minmax(0, 1fr); gap: 14pt; padding-block: 8pt; break-inside: avoid; }
+  .job__dates { font-size: 8.5pt; }
+  .job__org { font-size: 11pt; }
+  .job__place { font-size: 7.5pt; }
+  .job__what .h3 { margin-bottom: 4pt; }
+  .job__tag { font-size: 7.5pt; }
+  .job__diffs { display: none; }
+  #resume .bullets { gap: 2pt; }
+  #resume .bullets > li { padding-left: 11pt; }
+  #resume .bullets > li::before { left: 1pt; width: 4pt; height: 4pt; border-width: 1pt; }
+
+  #resume .split { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 18pt; }
+  .degree { grid-template-columns: 44pt minmax(0, 1fr) auto; gap: 8pt; padding: 5pt 0; break-inside: avoid; }
+  .degree__lvl { font-size: 11pt; }
+  .degree p { font-size: 8pt; }
+  .degree__yr { font-size: 8pt; }
+  #resume .card { padding: 0; border: 0; }
+  .certs__list { gap: 3pt; }
+  .certs__list li { font-size: 9.5pt; gap: 6pt; }
+  .certs__list .ico { width: 9pt; height: 9pt; margin-top: 2pt; }
+  #resume .certs .kicker { display: block; margin-bottom: 4pt; font: 600 8pt/1.3 var(--font-body); font-style: normal; letter-spacing: 0.1em; text-transform: uppercase; color: #000000; }
+
+  .skill-row { grid-template-columns: 112pt minmax(0, 1fr); gap: 14pt; padding: 4pt 0; break-inside: avoid; }
+  .skill-row__name { font-size: 9.5pt; gap: 6pt; }
+  .skill-row__name .ico { display: none; }
+  #resume .chips { gap: 0; display: block; }
+  #resume .chips .chip { display: inline; padding: 0; min-height: 0; border: 0; background: none; font: inherit; font-size: 9.5pt; color: var(--fg); white-space: normal; }
+  #resume .chips .chip:not(:last-child)::after { content: ", "; }
+
+  .cv-list > li { grid-template-columns: 112pt minmax(0, 1fr); gap: 14pt; padding: 5pt 0; break-inside: avoid; }
+  .cv-list__tags { display: block; margin: 0; }
+  .cv-list .chip { display: block; padding: 0; min-height: 0; border: 0; background: none; font-size: 8pt; color: var(--fg-dim); }
+  .cv-list p { margin-top: 2pt; max-width: none; }
+}

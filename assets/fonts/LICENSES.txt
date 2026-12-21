@@ -2,6 +2,5 @@ Fonts in this folder are self-hosted copies of open-source typefaces, each under
 
 - Archivo (variable) by Omnibus-Type
 - JetBrains Mono (variable) by JetBrains
-- Source Serif 4 (variable) by Adobe
 
 License text: https://openfontlicense.org
